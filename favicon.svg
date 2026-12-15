@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="mjavadz monogram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="mjavadz geometric code emblem">
   <style>
-    .bg { fill: #0f172a; }
-    .ring { stroke: #2dd4bf; }
-    .fg { fill: #f8fafc; }
-    .accent { fill: #2dd4bf; }
+    .bg { fill: #0b0f14; }
+    .hex { stroke: #2dd4bf; }
+    .code { stroke: #f1f5f9; }
+    .dot { fill: #2dd4bf; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #f8fafc; }
-      .ring { stroke: #0d9488; }
-      .fg { fill: #0f172a; }
-      .accent { fill: #0d9488; }
+      .bg { fill: #f6f5f1; }
+      .hex { stroke: #0f766e; }
+      .code { stroke: #0f172a; }
+      .dot { fill: #0f766e; }
     }
   </style>
   <rect class="bg" width="64" height="64" rx="16"/>
-  <rect class="ring" x="3" y="3" width="58" height="58" rx="13" fill="none" stroke-width="2.5"/>
-  <path class="fg" d="M14 44V20h5.6l8.4 13.4L36.4 20H42v24h-5.2V29.6L28 42.8l-8.8-13.2V44H14Z"/>
-  <circle class="accent" cx="48.5" cy="41.5" r="4"/>
+  <polygon class="hex" points="32,7 54,19.5 54,44.5 32,57 10,44.5 10,19.5" fill="none" stroke-width="2.6" stroke-linejoin="round"/>
+  <path class="code" d="M24.5 24.5 17.5 32l7 7.5M39.5 24.5 46.5 32l-7 7.5M34.5 22l-5 20" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="dot" cx="32" cy="14" r="2.4"/>
 </svg>

@@ -2,7 +2,7 @@ import { PROJECTS } from './data/projects.js';
 
 const I18N = {
   en: {
-    pageTitle: 'mjavadz — Web Developer & Product Builder | mjavadz.cv',
+    pageTitle: 'mjavadz — Web Architecture, From Idea to Live Product | mjavadz.cv',
     skipLink: 'Skip to main content',
     navProjects: 'Projects',
     navStack: 'Capabilities',
@@ -13,11 +13,11 @@ const I18N = {
     themeToDark: 'Switch to dark theme',
     themeToLight: 'Switch to light theme',
     heroBadge: 'Available for web & Web3 engineering',
-    heroTitleBefore: 'Building fast, resilient ',
-    heroTitleAccent: 'web products',
-    heroTitleAfter: ' from idea to production.',
+    heroTitleLine1: 'Engineering fast,',
+    heroTitleLine2: 'intentional web products',
+    heroTitleLine3: 'built to ship.',
     heroLead:
-      'Full-stack builder behind Rostara, PayVand Protocol, Keep Coffee, and open-source developer tools — shipping React interfaces, DeFi integrations, Chrome extensions, and lean static web experiences.',
+      'Full-stack developer crafting React interfaces, multi-chain DeFi flows, Chrome extensions, and fast static sites — engineered with clean architecture from first pixel to live domain.',
     ctaWork: 'Explore Projects',
     ctaGithub: 'GitHub',
     ctaEmail: 'Email Me',
@@ -53,16 +53,17 @@ const I18N = {
     aboutKicker: 'Background',
     aboutTitle: 'About mjavadz',
     aboutP1:
-      'I design and build end-to-end digital products — from high-conversion Persian & bilingual storefronts to multi-chain DeFi interfaces and privacy-first browser automation tools.',
-    aboutP2:
-      'Every project emphasizes practical engineering: fast initial loads, accessible keyboard navigation, clean dark/light theming, and reliable deployment on edge or static infrastructure.',
+      'I design and engineer end-to-end digital products — from high-conversion commercial storefronts to multi-chain DeFi interfaces and privacy-first browser tools.',
+    aboutBullet1: 'Clean, accessible UI architecture with native light/dark theming and crisp RTL/LTR precision.',
+    aboutBullet2: 'Performance-first delivery across static sites, edge functions, and full-stack web applications.',
+    aboutBullet3: 'Practical engineering focused on maintainability, real-world speed, and reliable deployment.',
     contactTitle: 'Connect',
     dialogHighlights: 'Key Highlights',
     dialogTech: 'Tech Stack',
     dialogClose: 'Close dialog'
   },
   fa: {
-    pageTitle: 'mjavadz — توسعه‌دهنده وب و سازنده محصول | mjavadz.cv',
+    pageTitle: 'mjavadz — معماری وب؛ از ایده تا محصول زنده | mjavadz.cv',
     skipLink: 'پرش به محتوای اصلی',
     navProjects: 'پروژه‌ها',
     navStack: 'مهارت‌ها',
@@ -73,11 +74,11 @@ const I18N = {
     themeToDark: 'تغییر به حالت تیره',
     themeToLight: 'تغییر به حالت روشن',
     heroBadge: 'آماده همکاری در پروژه‌های وب و وب۳',
-    heroTitleBefore: 'ساخت محصولات وبِ سریع، دقیق و ',
-    heroTitleAccent: 'آماده تولید',
-    heroTitleAfter: ' از ایده تا دیپلوی.',
+    heroTitleLine1: 'معماری و ساخت',
+    heroTitleLine2: 'محصولات وبِ سریع و ماندگار',
+    heroTitleLine3: 'از ایده تا استقرار نهایی.',
     heroLead:
-      'سازنده وب‌اپلیکیشن‌ها و ابزارهایی مثل رُستارا، پروتکل پی‌وند، کیپ کافی و افزونه‌های متن‌باز — از رابط‌های React و داشبوردهای کریپتو تا اکستنشن کروم و سایت‌های استاتیک فوق‌سریع.',
+      'طراحی و توسعه رابط‌های React، پلتفرم‌های فروشگاهی، پروتکل‌های دیفای و افزونه‌های مرورگر — با تمرکز بر سرعت واقعی، دیزاین دقیق و استقرار پایدار.',
     ctaWork: 'مشاهده پروژه‌ها',
     ctaGithub: 'گیتهاب',
     ctaEmail: 'ایمیل مستقیم',
@@ -113,9 +114,10 @@ const I18N = {
     aboutKicker: 'معرفی',
     aboutTitle: 'درباره من',
     aboutP1:
-      'محصولات دیجیتال را از طراحی هویت بصری و رابط کاربری تا پیاده‌سازی فنی و استقرار نهایی می‌سازم — از فروشگاه‌های مدرن فارسی تا رابط‌های چندزنجیره‌ای دیفای و ابزارهای اتوماسیون مرورگر.',
-    aboutP2:
-      'در تمام پروژه‌ها تمرکز اصلی روی سرعت بارگذاری بالا، تجربه کاربری روان در موبایل و دسکتاپ، تم روشن و تاریک استاندارد و کدنویسی قابل نگهداری است.',
+      'محصولات دیجیتال را از طراحی هویت بصری و رابط کاربری تا پیاده‌سازی فنی و استقرار نهایی می‌سازم؛ از فروشگاه‌های مدرن و پلتفرم‌های املاک تا رابط‌های دیفای.',
+    aboutBullet1: 'معماری رابط کاربری دسترس‌پذیر با پشتیبانی دقیق از فارسی RTL و تم روشن/تاریک استاندارد.',
+    aboutBullet2: 'اجرای پرسرعت روی سایت‌های استاتیک، Edge Functions و سرویس‌های فول‌استک.',
+    aboutBullet3: 'کدنویسی تمیز، قابل نگهداری و بهینه برای تجربه روان در موبایل و دسکتاپ.',
     contactTitle: 'ارتباط با من',
     dialogHighlights: 'ویژگی‌های کلیدی',
     dialogTech: 'تکنولوژی‌ها',
@@ -277,6 +279,12 @@ function buildProjectArtwork(project) {
       svg.appendChild(createSvgElement('path', { d: 'M292 86 c0 -14 14 -14 14 -28 M324 86 c0 -14 14 -14 14 -28 M356 86 c0 -14 14 -14 14 -28', fill: 'none', stroke: project.accent, 'stroke-width': '2.2', 'stroke-linecap': 'round' }));
       break;
     }
+    case 'amlakbamland': {
+      svg.appendChild(createSvgElement('path', { d: 'M210 198 V126 L320 66 L430 126 V198 Z', fill: project.accent, 'fill-opacity': '0.16', stroke: project.accent, 'stroke-width': '2.5', 'stroke-linejoin': 'round' }));
+      svg.appendChild(createSvgElement('rect', { x: 294, y: 138, width: 52, height: 60, rx: '4', fill: project.accent, 'fill-opacity': '0.28', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('line', { x1: 180, y1: 198, x2: 460, y2: 198, stroke: project.accent, 'stroke-width': '2', 'stroke-opacity': '0.7' }));
+      break;
+    }
     case 'ziguratgroup': {
       svg.appendChild(createSvgElement('rect', { x: 190, y: 184, width: 260, height: 34, rx: '4', fill: project.accent, 'fill-opacity': '0.18', stroke: project.accent, 'stroke-width': '2' }));
       svg.appendChild(createSvgElement('rect', { x: 225, y: 144, width: 190, height: 34, rx: '4', fill: project.accent, 'fill-opacity': '0.24', stroke: project.accent, 'stroke-width': '2' }));
@@ -390,16 +398,6 @@ function renderProjects() {
     preview.className = 'card-preview';
     preview.appendChild(buildProjectArtwork(project));
 
-    const idx = document.createElement('span');
-    idx.className = 'card-index';
-    idx.textContent = project.index;
-
-    const year = document.createElement('span');
-    year.className = 'card-year';
-    year.textContent = project.year;
-
-    preview.append(idx, year);
-
     const body = document.createElement('div');
     body.className = 'card-body';
 
@@ -481,7 +479,7 @@ function openProjectDialog(project) {
   const t = I18N[currentLang];
   const copy = project[currentLang];
 
-  document.getElementById('dialog-category').textContent = `${project.index} · ${copy.categoryLabel}`;
+  document.getElementById('dialog-category').textContent = copy.categoryLabel;
   document.getElementById('dialog-title').textContent = copy.title;
   document.getElementById('dialog-tagline').textContent = copy.tagline;
   document.getElementById('dialog-summary').textContent = copy.summary;

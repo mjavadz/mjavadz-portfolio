@@ -9,7 +9,7 @@
       document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
     } catch {}
   </script>
-  <title>mjavadz — Web Developer &amp; Product Builder | mjavadz.cv</title>
+  <title>mjavadz — Web Architecture, From Idea to Live Product | mjavadz.cv</title>
   <meta name="description" content="Portfolio of Javad (mjavadz): full-stack web applications, multi-chain DeFi interfaces, Chrome extensions, and Telegram Mini Apps.">
   <link rel="canonical" href="https://mjavadz.cv/">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
@@ -52,7 +52,13 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <span class="brand-mark" aria-hidden="true">MJ</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none">
+            <polygon points="32,7 54,19.5 54,44.5 32,57 10,44.5 10,19.5" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M24.5 24.5 17.5 32l7 7.5M39.5 24.5 46.5 32l-7 7.5M34.5 22l-5 20" stroke="var(--text)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="32" cy="14" r="3.2" fill="currentColor"/>
+          </svg>
+        </span>
         <span class="brand-text">
           <span class="brand-name">mjavadz</span>
           <span class="brand-domain">mjavadz.cv</span>
@@ -99,13 +105,13 @@
           </div>
 
           <h1 id="hero-heading" tabindex="-1" class="hero-title">
-            <span data-i18n="heroTitleBefore">Building fast, resilient </span>
-            <span class="hero-title-accent" data-i18n="heroTitleAccent">web products</span>
-            <span data-i18n="heroTitleAfter"> from idea to production.</span>
+            <span class="hero-line" data-i18n="heroTitleLine1">Engineering fast,</span>
+            <span class="hero-line hero-title-accent" data-i18n="heroTitleLine2">intentional web products</span>
+            <span class="hero-line" data-i18n="heroTitleLine3">built to ship.</span>
           </h1>
 
           <p class="hero-lead" data-i18n="heroLead">
-            Full-stack builder behind Rostara, PayVand Protocol, Keep Coffee, and open-source developer tools — shipping React interfaces, DeFi integrations, Chrome extensions, and lean static web experiences.
+            Full-stack developer crafting React interfaces, multi-chain DeFi flows, Chrome extensions, and fast static sites — engineered with clean architecture from first pixel to live domain.
           </p>
 
           <div class="hero-actions">
@@ -148,11 +154,11 @@
 
           <div class="profile-stats">
             <div class="stat-item">
-              <span class="stat-value">10</span>
+              <span class="stat-value">11</span>
               <span class="stat-label" data-i18n="statProjects">Projects</span>
             </div>
             <div class="stat-item">
-              <span class="stat-value">07</span>
+              <span class="stat-value">08</span>
               <span class="stat-label" data-i18n="statLive">Live Sites</span>
             </div>
             <div class="stat-item">
@@ -178,11 +184,11 @@
           <div class="filter-bar" role="group" aria-label="Filter projects by category">
             <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
               <span data-i18n="filterAll">All</span>
-              <span class="filter-count">10</span>
+              <span class="filter-count">11</span>
             </button>
             <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
               <span data-i18n="filterWeb">Web Apps</span>
-              <span class="filter-count">5</span>
+              <span class="filter-count">6</span>
             </button>
             <button type="button" class="filter-btn" data-filter="crypto" aria-pressed="false">
               <span data-i18n="filterCrypto">Crypto &amp; DeFi</span>
@@ -256,12 +262,14 @@
         <div class="about-panel">
           <span class="section-kicker" data-i18n="aboutKicker">Background</span>
           <h2 class="section-title" data-i18n="aboutTitle">About mjavadz</h2>
-          <p data-i18n="aboutP1">
-            I design and build end-to-end digital products — from high-conversion Persian &amp; bilingual storefronts to multi-chain DeFi interfaces and privacy-first browser automation tools.
+          <p class="about-lead" data-i18n="aboutP1">
+            I design and engineer end-to-end digital products — from high-conversion commercial storefronts to multi-chain DeFi interfaces and privacy-first browser tools.
           </p>
-          <p class="card-summary" data-i18n="aboutP2">
-            Every project emphasizes practical engineering: fast initial loads, accessible keyboard navigation, clean dark/light theming, and reliable deployment on edge or static infrastructure.
-          </p>
+          <ul class="about-pillars" role="list">
+            <li data-i18n="aboutBullet1">Clean, accessible UI architecture with native light/dark theming and crisp RTL/LTR precision.</li>
+            <li data-i18n="aboutBullet2">Performance-first delivery across static sites, edge functions, and full-stack web applications.</li>
+            <li data-i18n="aboutBullet3">Practical engineering focused on maintainability, real-world speed, and reliable deployment.</li>
+          </ul>
         </div>
 
         <div id="contact" class="contact-panel">
