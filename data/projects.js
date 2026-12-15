@@ -108,8 +108,80 @@ export const PROJECTS = [
     }
   },
   {
-    id: 'crypto-terminal',
+    id: 'ziguratgroup',
     index: '04',
+    category: 'web',
+    year: '2026',
+    repoUrl: null,
+    liveUrl: 'https://ziguratgroup.ir',
+    liveLabel: 'ziguratgroup.ir',
+    accent: '#14b8a6',
+    accentSoft: 'rgba(20, 184, 166, 0.14)',
+    stack: ['HTML5', 'Modern CSS', 'Vanilla JS', 'RTL Dark UI', 'Schema.org JSON-LD'],
+    en: {
+      title: 'Zigurat Group',
+      categoryLabel: 'Web Platform · Architecture & Real Estate',
+      tagline: 'Villa architecture, development & infrastructure showcase',
+      summary:
+        'Flagship Persian/RTL dark-themed web platform for Zigurat Group — covering modern, traditional, and neoclassical villa consulting, construction, renovation, and infrastructure in Kordan & Soheiliye.',
+      highlights: [
+        'Editorial dark architectural aesthetic tuned for high-value villa & land showcases',
+        'Comprehensive Schema.org LocalBusiness, Services, and FAQPage structured data',
+        'Mobile-first viewport optimization with Open Graph and rich preview metadata'
+      ]
+    },
+    fa: {
+      title: 'گروه زیگورات (Zigurat Group)',
+      categoryLabel: 'وب‌سایت · معماری و باغ‌ویلا',
+      tagline: 'مرجع تخصصی معماری، توسعه، بازسازی و زیرساخت باغ‌ویلا',
+      summary:
+        'وب‌سایت تخصصی گروه زیگورات با تم تیره معماری برای مشاوره خرید و فروش، مشارکت در ساخت، بازسازی و خدمات زیرساختی ویلاهای مدرن و نئوکلاسیک در زعفرانیه و سهیلیه کرج.',
+      highlights: [
+        'طراحی تیره و لوکس متناسب با هویت معماری، ویلاسازی و پروژه‌های لوکس',
+        'پیاده‌سازی داده‌های ساختاریافته کامل Schema.org (LocalBusiness، خدمات و FAQ)',
+        'بهینه‌سازی کامل نمایش موبایل و متا تگ‌های Open Graph برای سئو'
+      ]
+    }
+  },
+  {
+    id: 'shahreterans',
+    index: '05',
+    category: 'web',
+    year: '2026',
+    repoUrl: null,
+    liveUrl: 'https://shahreterans.ir',
+    liveLabel: 'shahreterans.ir',
+    accent: '#2563eb',
+    accentSoft: 'rgba(37, 99, 235, 0.14)',
+    stack: ['PHP', 'HTML5', 'CSS3', 'WebP Optimization', 'Store JSON-LD'],
+    en: {
+      title: 'ShahreTrans',
+      categoryLabel: 'Web Store · Power Protection',
+      tagline: 'Specialized stabilizer & voltage transformer store with online proforma',
+      summary:
+        'Commercial Persian/RTL storefront and technical catalog for residential, villa, and industrial voltage stabilizers — featuring multi-brand comparison and instant proforma invoice generation.',
+      highlights: [
+        'High-speed WebP product gallery with fetchpriority preloading for core hero visuals',
+        'Multi-branch Store JSON-LD structured data and SEO-focused product architecture',
+        'Online proforma invoice flow and technical consultation routing for industrial buyers'
+      ]
+    },
+    fa: {
+      title: 'شهر ترانس (ShahreTrans)',
+      categoryLabel: 'فروشگاه · تجهیزات حفاظت برق',
+      tagline: 'فروشگاه تخصصی استابلایزر و ترانس برق با صدور پیش‌فاکتور آنلاین',
+      summary:
+        'پلتفرم فروش و مشاوره تخصصی استابلایزرهای خانگی، باغ‌ویلا و صنعتی برای برندهای پایاولت، پرنیک، فاراتل، آلجا، مارال و تسلا همراه با صدور پیش‌فاکتور آنلاین.',
+      highlights: [
+        'بارگذاری سریع تصاویر WebP همراه با اولویت‌دهی preload برای المان‌های اصلی',
+        'اسکیما سئوی پیشرفته Store JSON-LD با پشتیبانی از شعب مختلف و اطلاعات تماس',
+        'جریان صدور پیش‌فاکتور آنلاین و مشاوره تخصصی انتخاب توان برای خریداران'
+      ]
+    }
+  },
+  {
+    id: 'crypto-terminal',
+    index: '06',
     category: 'crypto',
     year: '2026',
     repoUrl: 'https://github.com/mjavadz/crypto-terminal',
@@ -145,7 +217,7 @@ export const PROJECTS = [
   },
   {
     id: 'x-smart-cleaner',
-    index: '05',
+    index: '07',
     category: 'tools',
     year: '2026',
     repoUrl: 'https://github.com/mjavadz/x-smart-cleaner',
@@ -181,7 +253,7 @@ export const PROJECTS = [
   },
   {
     id: 'entheogenous',
-    index: '06',
+    index: '08',
     category: 'creative',
     year: '2026',
     repoUrl: 'https://github.com/mjavadz/entheogenous',
@@ -217,7 +289,7 @@ export const PROJECTS = [
   },
   {
     id: 'mersad-electric-tape',
-    index: '07',
+    index: '09',
     category: 'web',
     year: '2026',
     repoUrl: 'https://github.com/mjavadz/mersad-electric-tape',
@@ -253,7 +325,7 @@ export const PROJECTS = [
   },
   {
     id: 'nerkh-rooz',
-    index: '08',
+    index: '10',
     category: 'tools',
     year: '2025',
     repoUrl: 'https://github.com/mjavadz/nerkh-rooz',

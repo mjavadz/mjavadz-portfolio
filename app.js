@@ -23,13 +23,13 @@ const I18N = {
     ctaEmail: 'Email Me',
     profileRole: 'Web & Product Developer',
     profileBio: 'The less you know, the more you wonder.',
-    statRepos: 'Shipped Repos',
+    statProjects: 'Projects',
     statLive: 'Live Sites',
     statFocus: 'Core Stack',
     projectsKicker: 'Selected Work',
-    projectsTitle: 'Projects from GitHub',
+    projectsTitle: 'Selected Projects',
     projectsSub:
-      'Real repositories built, shipped, and maintained under github.com/mjavadz — spanning production storefronts, DeFi interfaces, browser extensions, and Telegram Mini Apps.',
+      'Production websites, multi-chain DeFi interfaces, browser extensions, and developer tools built and shipped by mjavadz.',
     filterAll: 'All',
     filterWeb: 'Web Apps',
     filterCrypto: 'Crypto & DeFi',
@@ -56,15 +56,7 @@ const I18N = {
       'I design and build end-to-end digital products — from high-conversion Persian & bilingual storefronts to multi-chain DeFi interfaces and privacy-first browser automation tools.',
     aboutP2:
       'Every project emphasizes practical engineering: fast initial loads, accessible keyboard navigation, clean dark/light theming, and reliable deployment on edge or static infrastructure.',
-    contactTitle: 'Connect & Links',
-    contactSub: 'Explore source code, live deployments, or reach out directly via email.',
-    linkEmail: 'Email',
-    linkGithub: 'GitHub Profile',
-    copyEmailBtn: 'Copy Email Address',
-    copiedFeedback: 'Copied m.javad.zamani@gmail.com to clipboard.',
-    copyFallback: 'Email: m.javad.zamani@gmail.com',
-    footerLeft: 'mjavadz.cv — Crafted with Semantic HTML, Modern CSS & Vanilla JS',
-    footerRight: 'Hosted on GitHub Pages',
+    contactTitle: 'Connect',
     dialogHighlights: 'Key Highlights',
     dialogTech: 'Tech Stack',
     dialogClose: 'Close dialog'
@@ -91,13 +83,13 @@ const I18N = {
     ctaEmail: 'ایمیل مستقیم',
     profileRole: 'توسعه‌دهنده وب و محصول',
     profileBio: 'هرچه کمتر بدانی، بیشتر شگفت‌زده می‌شوی.',
-    statRepos: 'ریپوی عمومی',
-    statLive: 'سایت فعال',
+    statProjects: 'پروژه منتخب',
+    statLive: 'سایت آنلاین',
     statFocus: 'تکنولوژی اصلی',
     projectsKicker: 'نمونه‌کارهای منتخب',
-    projectsTitle: 'پروژه‌های گیتهاب',
+    projectsTitle: 'پروژه‌ها و وب‌سایت‌ها',
     projectsSub:
-      'مجموعه‌ای از وب‌سایت‌ها، وب‌اپلیکیشن‌ها و ابزارهای واقعی منتشرشده در اکانت github.com/mjavadz با لینک دمو و سورس‌کد.',
+      'مجموعه‌ای از وب‌سایت‌های تجاری، وب‌اپلیکیشن‌ها و ابزارهای متن‌باز ساخته‌شده توسط mjavadz همراه با لینک دمو و سورس‌کد.',
     filterAll: 'همه',
     filterWeb: 'وب‌اپ و فروشگاه',
     filterCrypto: 'کریپتو و دیفای',
@@ -124,15 +116,7 @@ const I18N = {
       'محصولات دیجیتال را از طراحی هویت بصری و رابط کاربری تا پیاده‌سازی فنی و استقرار نهایی می‌سازم — از فروشگاه‌های مدرن فارسی تا رابط‌های چندزنجیره‌ای دیفای و ابزارهای اتوماسیون مرورگر.',
     aboutP2:
       'در تمام پروژه‌ها تمرکز اصلی روی سرعت بارگذاری بالا، تجربه کاربری روان در موبایل و دسکتاپ، تم روشن و تاریک استاندارد و کدنویسی قابل نگهداری است.',
-    contactTitle: 'راه‌های ارتباطی',
-    contactSub: 'برای بررسی سورس‌کدها، دیدن نمونه‌های زنده یا ارتباط مستقیم از ایمیل استفاده کنید.',
-    linkEmail: 'ایمیل مستقیم',
-    linkGithub: 'پروفایل گیتهاب',
-    copyEmailBtn: 'کپی آدرس ایمیل',
-    copiedFeedback: 'ایمیل m.javad.zamani@gmail.com در کلیپ‌بورد کپی شد.',
-    copyFallback: 'ایمیل: m.javad.zamani@gmail.com',
-    footerLeft: 'mjavadz.cv — ساخته‌شده با HTML معنایی، CSS مدرن و جاوااسکریپت',
-    footerRight: 'میزبانی‌شده روی GitHub Pages',
+    contactTitle: 'ارتباط با من',
     dialogHighlights: 'ویژگی‌های کلیدی',
     dialogTech: 'تکنولوژی‌ها',
     dialogClose: 'بستن پنجره'
@@ -291,6 +275,19 @@ function buildProjectArtwork(project) {
       svg.appendChild(createSvgElement('rect', { x: 255, y: 102, width: 130, height: 96, rx: '22', fill: project.accent, 'fill-opacity': '0.2', stroke: project.accent, 'stroke-width': '2.5' }));
       svg.appendChild(createSvgElement('path', { d: 'M385 120 h20 a18 18 0 0 1 0 36 h-20', fill: 'none', stroke: project.accent, 'stroke-width': '2.5' }));
       svg.appendChild(createSvgElement('path', { d: 'M292 86 c0 -14 14 -14 14 -28 M324 86 c0 -14 14 -14 14 -28 M356 86 c0 -14 14 -14 14 -28', fill: 'none', stroke: project.accent, 'stroke-width': '2.2', 'stroke-linecap': 'round' }));
+      break;
+    }
+    case 'ziguratgroup': {
+      svg.appendChild(createSvgElement('rect', { x: 190, y: 184, width: 260, height: 34, rx: '4', fill: project.accent, 'fill-opacity': '0.18', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('rect', { x: 225, y: 144, width: 190, height: 34, rx: '4', fill: project.accent, 'fill-opacity': '0.24', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('rect', { x: 260, y: 104, width: 120, height: 34, rx: '4', fill: project.accent, 'fill-opacity': '0.32', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('rect', { x: 295, y: 66, width: 50, height: 32, rx: '4', fill: project.accent, 'fill-opacity': '0.45', stroke: project.accent, 'stroke-width': '2' }));
+      break;
+    }
+    case 'shahreterans': {
+      svg.appendChild(createSvgElement('circle', { cx: 268, cy: 140, r: 54, fill: project.accent, 'fill-opacity': '0.14', stroke: project.accent, 'stroke-width': '2.4' }));
+      svg.appendChild(createSvgElement('circle', { cx: 372, cy: 140, r: 54, fill: project.accent, 'fill-opacity': '0.14', stroke: project.accent, 'stroke-width': '2.4' }));
+      svg.appendChild(createSvgElement('path', { d: 'M175 140 Q210 92 245 140 T315 140 T385 140 T455 140', fill: 'none', stroke: project.accent, 'stroke-width': '2.8', 'stroke-linecap': 'round' }));
       break;
     }
     case 'crypto-terminal': {
@@ -460,14 +457,16 @@ function renderProjects() {
       actions.appendChild(liveLink);
     }
 
-    const repoLink = document.createElement('a');
-    repoLink.className = 'card-btn';
-    repoLink.href = project.repoUrl;
-    repoLink.target = '_blank';
-    repoLink.rel = 'noopener noreferrer';
-    repoLink.textContent = t.btnRepo;
-    repoLink.setAttribute('aria-label', `${t.btnRepo}: ${copy.title}`);
-    actions.appendChild(repoLink);
+    if (project.repoUrl) {
+      const repoLink = document.createElement('a');
+      repoLink.className = 'card-btn';
+      repoLink.href = project.repoUrl;
+      repoLink.target = '_blank';
+      repoLink.rel = 'noopener noreferrer';
+      repoLink.textContent = t.btnRepo;
+      repoLink.setAttribute('aria-label', `${t.btnRepo}: ${copy.title}`);
+      actions.appendChild(repoLink);
+    }
 
     body.append(metaRow, title, summary, tags, actions);
     card.append(preview, body);
@@ -520,13 +519,15 @@ function openProjectDialog(project) {
     footer.appendChild(live);
   }
 
-  const repo = document.createElement('a');
-  repo.className = project.liveUrl ? 'btn btn--secondary' : 'btn btn--primary';
-  repo.href = project.repoUrl;
-  repo.target = '_blank';
-  repo.rel = 'noopener noreferrer';
-  repo.textContent = t.btnRepo;
-  footer.appendChild(repo);
+  if (project.repoUrl) {
+    const repo = document.createElement('a');
+    repo.className = project.liveUrl ? 'btn btn--secondary' : 'btn btn--primary';
+    repo.href = project.repoUrl;
+    repo.target = '_blank';
+    repo.rel = 'noopener noreferrer';
+    repo.textContent = t.btnRepo;
+    footer.appendChild(repo);
+  }
 
   dialog.showModal();
 }
@@ -579,22 +580,6 @@ function initDialog() {
   });
 }
 
-function initCopyEmail() {
-  const btn = document.getElementById('copy-email-btn');
-  const feedback = document.getElementById('copy-feedback');
-  if (!btn || !feedback) return;
-
-  btn.addEventListener('click', async () => {
-    const t = I18N[currentLang];
-    try {
-      await navigator.clipboard.writeText('m.javad.zamani@gmail.com');
-      feedback.textContent = t.copiedFeedback;
-    } catch {
-      feedback.textContent = t.copyFallback;
-    }
-  });
-}
-
 function initLanguageToggle() {
   const langBtn = document.getElementById('lang-toggle');
   if (!langBtn) return;
@@ -609,6 +594,5 @@ function initLanguageToggle() {
 initColorSchemeToggle();
 initFilters();
 initDialog();
-initCopyEmail();
 initLanguageToggle();
 applyLanguage(currentLang);
