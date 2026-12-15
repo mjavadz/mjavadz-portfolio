@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch {}
+  </script>
+  <title>mjavadz — Web Developer &amp; Product Builder | mjavadz.cv</title>
+  <meta name="description" content="Portfolio of Javad (mjavadz): full-stack web applications, multi-chain DeFi interfaces, Chrome extensions, and Telegram Mini Apps.">
+  <link rel="canonical" href="https://mjavadz.cv/">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mjavadz.cv/">
+  <meta property="og:title" content="mjavadz — Web Developer &amp; Product Builder">
+  <meta property="og:description" content="Selected websites, DeFi interfaces, Chrome extensions, and developer tools built by mjavadz.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@entheogenous">
+
+  <!-- Resource hints for web fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700;800&display=swap">
+
+  <link rel="stylesheet" href="./styles.css">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "mjavadz",
+      "url": "https://mjavadz.cv/",
+      "sameAs": [
+        "https://github.com/mjavadz",
+        "https://x.com/entheogenous"
+      ],
+      "jobTitle": "Web & Product Developer"
+    }
+  </script>
+</head>
+<body>
+  <div class="page-grid-bg" aria-hidden="true"></div>
+  <a href="#hero-heading" class="skip-link visually-hidden" data-i18n="skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">MJ</span>
+        <span class="brand-text">
+          <span class="brand-name">mjavadz</span>
+          <span class="brand-domain">mjavadz.cv</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list" role="list">
+          <li><a href="#projects" class="nav-link" data-i18n="navProjects">Projects</a></li>
+          <li><a href="#capabilities" class="nav-link" data-i18n="navStack">Capabilities</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="navAbout">About</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" type="button" class="lang-btn" aria-label="Switch language to Persian">فارسی</button>
+        <button id="theme-toggle" type="button" class="icon-btn theme-toggle">
+          <span class="theme-option theme-option--dark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+            <span class="visually-hidden" data-i18n="themeToDark">Switch to dark theme</span>
+          </span>
+          <span class="theme-option theme-option--light">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="visually-hidden" data-i18n="themeToLight">Switch to light theme</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">Open to web, Web3 &amp; product engineering work</span>
+          </div>
+
+          <h1 id="hero-heading" tabindex="-1" class="hero-title">
+            <span data-i18n="heroTitleBefore">Building fast, resilient </span>
+            <span class="hero-title-accent" data-i18n="heroTitleAccent">web products</span>
+            <span data-i18n="heroTitleAfter"> from idea to production.</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="heroLead">
+            Full-stack builder behind Rostara, PayVand Protocol, Keep Coffee, and open-source developer tools — shipping React interfaces, DeFi integrations, Chrome extensions, and lean static web experiences.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn--primary" data-i18n="ctaWork">Explore Projects</a>
+            <a href="https://github.com/mjavadz" target="_blank" rel="noopener noreferrer" class="btn btn--secondary" data-i18n="ctaGithub">github.com/mjavadz</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Developer summary">
+          <div class="profile-head">
+            <img
+              class="profile-avatar"
+              src="https://avatars.githubusercontent.com/u/44606616?v=4"
+              alt="mjavadz GitHub avatar"
+              width="56"
+              height="56"
+              fetchpriority="high"
+            >
+            <div>
+              <div class="brand-name" data-i18n="profileRole">Web &amp; Product Developer</div>
+              <div class="profile-handle"><bdi dir="ltr">@mjavadz · mjavadz.cv</bdi></div>
+            </div>
+          </div>
+
+          <p class="card-summary" data-i18n="profileBio">The less you know, the more you wonder.</p>
+
+          <div class="profile-stats">
+            <div class="stat-item">
+              <span class="stat-value">08</span>
+              <span class="stat-label" data-i18n="statRepos">Shipped Repos</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">05</span>
+              <span class="stat-label" data-i18n="statLive">Live Sites</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">TS/JS</span>
+              <span class="stat-label" data-i18n="statFocus">Core Stack</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="projectsKicker">Selected Work</span>
+            <h2 class="section-title" data-i18n="projectsTitle">Projects from GitHub</h2>
+            <p class="section-sub" data-i18n="projectsSub">
+              Real repositories built, shipped, and maintained under github.com/mjavadz — spanning production storefronts, DeFi interfaces, browser extensions, and Telegram Mini Apps.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
+              <span data-i18n="filterAll">All</span>
+              <span class="filter-count">8</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
+              <span data-i18n="filterWeb">Web Apps</span>
+              <span class="filter-count">3</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="crypto" aria-pressed="false">
+              <span data-i18n="filterCrypto">Crypto &amp; DeFi</span>
+              <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">
+              <span data-i18n="filterTools">Tools &amp; Bots</span>
+              <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="creative" aria-pressed="false">
+              <span data-i18n="filterCreative">Art &amp; Showcase</span>
+              <span class="filter-count">1</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="capabilities" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="stackKicker">Engineering</span>
+            <h2 class="section-title" data-i18n="stackTitle">Capabilities &amp; Stack</h2>
+            <p class="section-sub" data-i18n="stackSub">
+              Focused on clean UI architecture, accessibility, RTL/LTR precision, and zero-bloat deployment.
+            </p>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-card">
+            <div class="stack-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="stack-title" data-i18n="stack1Title">Frontend Systems</h3>
+            <p class="stack-desc" data-i18n="stack1Desc">React 19, TypeScript, Vite, Tailwind CSS, responsive CSS Grid/Flexbox, and bilingual RTL/LTR i18n.</p>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <h3 class="stack-title" data-i18n="stack2Title">Web3 &amp; Markets</h3>
+            <p class="stack-desc" data-i18n="stack2Desc">Non-custodial DEX flows across EVM, Solana &amp; TON, Lightweight Charts, and real-time asset dashboards.</p>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+            </div>
+            <h3 class="stack-title" data-i18n="stack3Title">Extensions &amp; Bots</h3>
+            <p class="stack-desc" data-i18n="stack3Desc">Manifest V3 Chrome extensions with Background Service Workers, Python FastAPI services, and Telegram Mini Apps.</p>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="stack-title" data-i18n="stack4Title">Edge &amp; Static Hosting</h3>
+            <p class="stack-desc" data-i18n="stack4Desc">GitHub Pages, Cloudflare Pages &amp; Functions, SEO metadata, JSON-LD, and performance-first static delivery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-panel">
+          <span class="section-kicker" data-i18n="aboutKicker">Background</span>
+          <h2 class="section-title" data-i18n="aboutTitle">About mjavadz</h2>
+          <p data-i18n="aboutP1">
+            I design and build end-to-end digital products — from high-conversion Persian &amp; bilingual storefronts to multi-chain DeFi interfaces and privacy-first browser automation tools.
+          </p>
+          <p class="card-summary" data-i18n="aboutP2">
+            Every project emphasizes practical engineering: fast initial loads, accessible keyboard navigation, clean dark/light theming, and reliable deployment on edge or static infrastructure.
+          </p>
+        </div>
+
+        <div id="contact" class="contact-panel">
+          <h2 class="section-title" data-i18n="contactTitle">Connect &amp; Links</h2>
+          <p class="card-summary" data-i18n="contactSub">Explore source code, live deployments, or reach out directly.</p>
+
+          <div class="contact-links">
+            <a class="contact-link" href="https://github.com/mjavadz" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="linkGithub">GitHub Profile</span>
+              <span class="contact-meta" dir="ltr">github.com/mjavadz</span>
+            </a>
+
+            <a class="contact-link" href="https://x.com/entheogenous" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="linkX">X / Twitter</span>
+              <span class="contact-meta" dir="ltr">@entheogenous</span>
+            </a>
+
+            <button id="copy-domain-btn" type="button" class="contact-link">
+              <span data-i18n="copyDomainBtn">Copy mjavadz.cv</span>
+              <span class="contact-meta" dir="ltr">https://mjavadz.cv</span>
+            </button>
+          </div>
+
+          <p id="copy-feedback" class="copy-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerLeft">mjavadz.cv — Crafted with Semantic HTML, Modern CSS &amp; Vanilla JS</span>
+      <span data-i18n="footerRight">Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <div>
+        <div id="dialog-category" class="card-category"></div>
+        <h2 id="dialog-title" class="card-title"></h2>
+        <p id="dialog-tagline" class="card-summary"></p>
+      </div>
+      <button id="dialog-close-btn" type="button" class="icon-btn" aria-label="Close dialog">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="dialog-body">
+      <p id="dialog-summary"></p>
+      <div>
+        <h3 id="dialog-highlights-heading" class="stack-title">Key Highlights</h3>
+        <ul id="dialog-highlights" class="dialog-highlights"></ul>
+      </div>
+      <div>
+        <h3 id="dialog-stack-heading" class="stack-title">Tech Stack</h3>
+        <ul id="dialog-stack" class="tag-list" role="list"></ul>
+      </div>
+    </div>
+
+    <div id="dialog-footer" class="dialog-footer"></div>
+  </dialog>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

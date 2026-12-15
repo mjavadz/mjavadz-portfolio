@@ -1,0 +1,601 @@
+import { PROJECTS } from './data/projects.js';
+
+const I18N = {
+  en: {
+    pageTitle: 'mjavadz — Web Developer & Product Builder | mjavadz.cv',
+    skipLink: 'Skip to main content',
+    navProjects: 'Projects',
+    navStack: 'Capabilities',
+    navAbout: 'About',
+    navContact: 'Contact',
+    langSwitch: 'فارسی',
+    langAria: 'Switch language to Persian',
+    themeToDark: 'Switch to dark theme',
+    themeToLight: 'Switch to light theme',
+    heroBadge: 'Open to web, Web3 & product engineering work',
+    heroTitleBefore: 'Building fast, resilient ',
+    heroTitleAccent: 'web products',
+    heroTitleAfter: ' from idea to production.',
+    heroLead:
+      'Full-stack builder behind Rostara, PayVand Protocol, Keep Coffee, and open-source developer tools — shipping React interfaces, DeFi integrations, Chrome extensions, and lean static web experiences.',
+    ctaWork: 'Explore Projects',
+    ctaGithub: 'github.com/mjavadz',
+    profileRole: 'Web & Product Developer',
+    profileBio: 'The less you know, the more you wonder.',
+    statRepos: 'Shipped Repos',
+    statLive: 'Live Sites',
+    statFocus: 'Core Stack',
+    projectsKicker: 'Selected Work',
+    projectsTitle: 'Projects from GitHub',
+    projectsSub:
+      'Real repositories built, shipped, and maintained under github.com/mjavadz — spanning production storefronts, DeFi interfaces, browser extensions, and Telegram Mini Apps.',
+    filterAll: 'All',
+    filterWeb: 'Web Apps',
+    filterCrypto: 'Crypto & DeFi',
+    filterTools: 'Tools & Bots',
+    filterCreative: 'Art & Showcase',
+    btnDetails: 'Details',
+    btnLive: 'Live Site',
+    btnRepo: 'GitHub',
+    stackKicker: 'Engineering',
+    stackTitle: 'Capabilities & Stack',
+    stackSub: 'Focused on clean UI architecture, accessibility, RTL/LTR precision, and zero-bloat deployment.',
+    stack1Title: 'Frontend Systems',
+    stack1Desc: 'React 19, TypeScript, Vite, Tailwind CSS, responsive CSS Grid/Flexbox, and bilingual RTL/LTR i18n.',
+    stack2Title: 'Web3 & Markets',
+    stack2Desc: 'Non-custodial DEX flows across EVM, Solana & TON, Lightweight Charts, and real-time asset dashboards.',
+    stack3Title: 'Extensions & Bots',
+    stack3Desc: 'Manifest V3 Chrome extensions with Background Service Workers, Python FastAPI services, and Telegram Mini Apps.',
+    stack4Title: 'Edge & Static Hosting',
+    stack4Desc: 'GitHub Pages, Cloudflare Pages & Functions, SEO metadata, JSON-LD, and performance-first static delivery.',
+    aboutKicker: 'Background',
+    aboutTitle: 'About mjavadz',
+    aboutP1:
+      'I design and build end-to-end digital products — from high-conversion Persian & bilingual storefronts to multi-chain DeFi interfaces and privacy-first browser automation tools.',
+    aboutP2:
+      'Every project emphasizes practical engineering: fast initial loads, accessible keyboard navigation, clean dark/light theming, and reliable deployment on edge or static infrastructure.',
+    contactTitle: 'Connect & Links',
+    contactSub: 'Explore source code, live deployments, or reach out directly.',
+    linkGithub: 'GitHub Profile',
+    linkX: 'X / Twitter',
+    linkDomain: 'Portfolio Domain',
+    copyDomainBtn: 'Copy mjavadz.cv',
+    copiedFeedback: 'Copied https://mjavadz.cv to clipboard.',
+    copyFallback: 'Domain: https://mjavadz.cv',
+    footerLeft: 'mjavadz.cv — Crafted with Semantic HTML, Modern CSS & Vanilla JS',
+    footerRight: 'Hosted on GitHub Pages',
+    dialogHighlights: 'Key Highlights',
+    dialogTech: 'Tech Stack',
+    dialogClose: 'Close dialog'
+  },
+  fa: {
+    pageTitle: 'mjavadz — توسعه‌دهنده وب و سازنده محصول | mjavadz.cv',
+    skipLink: 'پرش به محتوای اصلی',
+    navProjects: 'پروژه‌ها',
+    navStack: 'مهارت‌ها',
+    navAbout: 'درباره من',
+    navContact: 'تماس',
+    langSwitch: 'EN',
+    langAria: 'تغییر زبان به انگلیسی',
+    themeToDark: 'تغییر به حالت تیره',
+    themeToLight: 'تغییر به حالت روشن',
+    heroBadge: 'آماده همکاری در پروژه‌های وب، وب۳ و توسعه محصول',
+    heroTitleBefore: 'ساخت محصولات وبِ سریع، دقیق و ',
+    heroTitleAccent: 'آماده تولید',
+    heroTitleAfter: ' از ایده تا دیپلوی.',
+    heroLead:
+      'سازنده وب‌اپلیکیشن‌ها و ابزارهایی مثل رُستارا، پروتکل پی‌وند، کیپ کافی و افزونه‌های متن‌باز — از رابط‌های React و داشبوردهای کریپتو تا اکستنشن کروم و سایت‌های استاتیک فوق‌سریع.',
+    ctaWork: 'مشاهده پروژه‌ها',
+    ctaGithub: 'گیتهاب mjavadz',
+    profileRole: 'توسعه‌دهنده وب و محصول',
+    profileBio: 'هرچه کمتر بدانی، بیشتر شگفت‌زده می‌شوی.',
+    statRepos: 'ریپوی عمومی',
+    statLive: 'سایت فعال',
+    statFocus: 'تکنولوژی اصلی',
+    projectsKicker: 'نمونه‌کارهای منتخب',
+    projectsTitle: 'پروژه‌های گیتهاب',
+    projectsSub:
+      'مجموعه‌ای از وب‌سایت‌ها، وب‌اپلیکیشن‌ها و ابزارهای واقعی منتشرشده در اکانت github.com/mjavadz با لینک دمو و سورس‌کد.',
+    filterAll: 'همه',
+    filterWeb: 'وب‌اپ و فروشگاه',
+    filterCrypto: 'کریپتو و دیفای',
+    filterTools: 'ابزار و ربات',
+    filterCreative: 'هنر و نمایشگاهی',
+    btnDetails: 'جزئیات',
+    btnLive: 'مشاهده سایت',
+    btnRepo: 'سورس گیتهاب',
+    stackKicker: 'توانمندی‌های فنی',
+    stackTitle: 'تخصص و پشته فناوری',
+    stackSub: 'تمرکز بر معماری تمیز فرانت‌اند، دسترس‌پذیری، پشتیبانی دقیق از فارسی RTL و دیپلوی سریع.',
+    stack1Title: 'سیستم‌های فرانت‌اند',
+    stack1Desc: 'توسعه با React 19، TypeScript، Vite، Tailwind CSS و پیاده‌سازی دوزبانه دقیق RTL/LTR.',
+    stack2Title: 'وب۳ و بازارهای مالی',
+    stack2Desc: 'رابط‌های سواپ غیرحضانتی روی شبکه‌های EVM، سولانا و TON، نمودارهای مالی و داشبوردهای لحظه‌ای.',
+    stack3Title: 'اکستنشن و ربات تلگرام',
+    stack3Desc: 'افزونه‌های Manifest V3 کروم با Service Worker، بک‌اند FastAPI پایتون و مینی‌اپ تلگرام.',
+    stack4Title: 'میزبانی ابری و استاتیک',
+    stack4Desc: 'راه‌اندازی و دیپلوی روی GitHub Pages و Cloudflare Pages/Functions با سئو و سرعت بالا.',
+    aboutKicker: 'معرفی',
+    aboutTitle: 'درباره من',
+    aboutP1:
+      'محصولات دیجیتال را از طراحی هویت بصری و رابط کاربری تا پیاده‌سازی فنی و استقرار نهایی می‌سازم — از فروشگاه‌های مدرن فارسی تا رابط‌های چندزنجیره‌ای دیفای و ابزارهای اتوماسیون مرورگر.',
+    aboutP2:
+      'در تمام پروژه‌ها تمرکز اصلی روی سرعت بارگذاری بالا، تجربه کاربری روان در موبایل و دسکتاپ، تم روشن و تاریک استاندارد و کدنویسی قابل نگهداری است.',
+    contactTitle: 'راه‌های ارتباطی',
+    contactSub: 'برای بررسی سورس‌کدها، دیدن نمونه‌های زنده یا ارتباط مستقیم از لینک‌های زیر استفاده کنید.',
+    linkGithub: 'پروفایل گیتهاب',
+    linkX: 'حساب X / توییتر',
+    linkDomain: 'دامنه پورتفولیو',
+    copyDomainBtn: 'کپی آدرس mjavadz.cv',
+    copiedFeedback: 'آدرس https://mjavadz.cv در کلیپ‌بورد کپی شد.',
+    copyFallback: 'آدرس: https://mjavadz.cv',
+    footerLeft: 'mjavadz.cv — ساخته‌شده با HTML معنایی، CSS مدرن و جاوااسکریپت',
+    footerRight: 'میزبانی‌شده روی GitHub Pages',
+    dialogHighlights: 'ویژگی‌های کلیدی',
+    dialogTech: 'تکنولوژی‌ها',
+    dialogClose: 'بستن پنجره'
+  }
+};
+
+const STORAGE_LANG_KEY = 'portfolio-lang';
+const STORAGE_SCHEME_KEY = 'color-scheme';
+
+let currentLang = detectInitialLang();
+let currentFilter = 'all';
+
+function safeStorageGet(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function safeStorageSet(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // Ignore when site data storage is restricted
+  }
+}
+
+function safeStorageRemove(key) {
+  try {
+    localStorage.removeItem(key);
+  } catch {
+    // Ignore when site data storage is restricted
+  }
+}
+
+function detectInitialLang() {
+  const saved = safeStorageGet(STORAGE_LANG_KEY);
+  if (saved === 'en' || saved === 'fa') {
+    return saved;
+  }
+  const browserLang = (navigator.language || '').toLowerCase();
+  return browserLang.startsWith('fa') ? 'fa' : 'en';
+}
+
+function getSystemColorScheme() {
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+
+function getRenderedColorScheme() {
+  const stored = safeStorageGet(STORAGE_SCHEME_KEY);
+  if (stored === 'light' || stored === 'dark') {
+    return stored;
+  }
+  return getSystemColorScheme();
+}
+
+function applyColorSchemeMeta(value) {
+  const meta = document.querySelector('meta[name="color-scheme"]');
+  if (meta) {
+    meta.content = value === 'light' || value === 'dark' ? value : 'light dark';
+  }
+}
+
+function initColorSchemeToggle() {
+  const toggleBtn = document.getElementById('theme-toggle');
+  if (!toggleBtn) return;
+
+  toggleBtn.addEventListener('click', () => {
+    const rendered = getRenderedColorScheme();
+    const target = rendered === 'dark' ? 'light' : 'dark';
+    const system = getSystemColorScheme();
+
+    if (target === system) {
+      safeStorageRemove(STORAGE_SCHEME_KEY);
+      applyColorSchemeMeta('light dark');
+    } else {
+      safeStorageSet(STORAGE_SCHEME_KEY, target);
+      applyColorSchemeMeta(target);
+    }
+  });
+
+  window.addEventListener('storage', (event) => {
+    if (event.key === STORAGE_SCHEME_KEY) {
+      applyColorSchemeMeta(event.newValue || 'light dark');
+    }
+  });
+}
+
+function createSvgElement(tag, attrs = {}) {
+  const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [key, val] of Object.entries(attrs)) {
+    el.setAttribute(key, String(val));
+  }
+  return el;
+}
+
+function buildProjectArtwork(project) {
+  const svg = createSvgElement('svg', {
+    viewBox: '0 0 640 280',
+    'aria-hidden': 'true',
+    preserveAspectRatio: 'xMidYMid slice'
+  });
+
+  const bg = createSvgElement('rect', {
+    width: '640',
+    height: '280',
+    fill: project.accentSoft
+  });
+  svg.appendChild(bg);
+
+  // Architectural guide lines
+  for (let x = 80; x < 640; x += 80) {
+    svg.appendChild(
+      createSvgElement('line', {
+        x1: x,
+        y1: 0,
+        x2: x,
+        y2: 280,
+        stroke: project.accent,
+        'stroke-opacity': '0.16',
+        'stroke-width': '1'
+      })
+    );
+  }
+  for (let y = 70; y < 280; y += 70) {
+    svg.appendChild(
+      createSvgElement('line', {
+        x1: 0,
+        y1: y,
+        x2: 640,
+        y2: y,
+        stroke: project.accent,
+        'stroke-opacity': '0.16',
+        'stroke-width': '1'
+      })
+    );
+  }
+
+  // Distinct geometric signature per project
+  switch (project.id) {
+    case 'rostara': {
+      svg.appendChild(createSvgElement('circle', { cx: 320, cy: 140, r: 78, fill: 'none', stroke: project.accent, 'stroke-width': '2.5', 'stroke-opacity': '0.7' }));
+      svg.appendChild(createSvgElement('path', { d: 'M320 198 C320 135 375 95 402 88 C395 142 355 182 320 198 Z', fill: project.accent, 'fill-opacity': '0.28', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('path', { d: 'M320 198 C320 142 268 106 242 98 C249 148 286 184 320 198 Z', fill: project.accent, 'fill-opacity': '0.18', stroke: project.accent, 'stroke-width': '2' }));
+      break;
+    }
+    case 'payvand': {
+      svg.appendChild(createSvgElement('circle', { cx: 245, cy: 140, r: 52, fill: 'none', stroke: project.accent, 'stroke-width': '2.5' }));
+      svg.appendChild(createSvgElement('circle', { cx: 395, cy: 140, r: 52, fill: 'none', stroke: project.accent, 'stroke-width': '2.5' }));
+      svg.appendChild(createSvgElement('path', { d: 'M297 140 L343 140 M331 128 L345 140 L331 152', fill: 'none', stroke: project.accent, 'stroke-width': '3', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+      svg.appendChild(createSvgElement('circle', { cx: 320, cy: 140, r: 88, fill: 'none', stroke: project.accent, 'stroke-dasharray': '6 6', 'stroke-opacity': '0.45' }));
+      break;
+    }
+    case 'keepcoffee': {
+      svg.appendChild(createSvgElement('rect', { x: 255, y: 102, width: 130, height: 96, rx: '22', fill: project.accent, 'fill-opacity': '0.2', stroke: project.accent, 'stroke-width': '2.5' }));
+      svg.appendChild(createSvgElement('path', { d: 'M385 120 h20 a18 18 0 0 1 0 36 h-20', fill: 'none', stroke: project.accent, 'stroke-width': '2.5' }));
+      svg.appendChild(createSvgElement('path', { d: 'M292 86 c0 -14 14 -14 14 -28 M324 86 c0 -14 14 -14 14 -28 M356 86 c0 -14 14 -14 14 -28', fill: 'none', stroke: project.accent, 'stroke-width': '2.2', 'stroke-linecap': 'round' }));
+      break;
+    }
+    case 'crypto-terminal': {
+      svg.appendChild(createSvgElement('polyline', { points: '130,200 215,155 275,172 355,105 425,130 510,72', fill: 'none', stroke: project.accent, 'stroke-width': '3', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+      const bars = [
+        [180, 175, 32],
+        [240, 150, 56],
+        [300, 132, 74],
+        [360, 118, 88],
+        [420, 145, 61],
+        [480, 92, 114]
+      ];
+      for (const [bx, by, bh] of bars) {
+        svg.appendChild(createSvgElement('rect', { x: bx, y: by, width: 16, height: bh, rx: 3, fill: project.accent, 'fill-opacity': '0.25' }));
+      }
+      break;
+    }
+    case 'x-smart-cleaner': {
+      svg.appendChild(createSvgElement('path', { d: 'M320 58 L398 92 V146 C398 192 365 224 320 238 C275 224 242 192 242 146 V92 Z', fill: project.accent, 'fill-opacity': '0.2', stroke: project.accent, 'stroke-width': '2.5' }));
+      svg.appendChild(createSvgElement('polyline', { points: '286,144 310,168 358,120', fill: 'none', stroke: project.accent, 'stroke-width': '3.5', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+      break;
+    }
+    case 'entheogenous': {
+      for (let i = 0; i < 5; i += 1) {
+        const size = 34 + i * 24;
+        svg.appendChild(
+          createSvgElement('rect', {
+            x: 320 - size,
+            y: 140 - size,
+            width: size * 2,
+            height: size * 2,
+            rx: '8',
+            fill: 'none',
+            stroke: project.accent,
+            'stroke-width': '1.75',
+            'stroke-opacity': String(0.9 - i * 0.14),
+            transform: `rotate(${i * 15} 320 140)`
+          })
+        );
+      }
+      break;
+    }
+    case 'mersad-electric-tape': {
+      svg.appendChild(createSvgElement('circle', { cx: 320, cy: 140, r: 76, fill: 'none', stroke: project.accent, 'stroke-width': '3' }));
+      svg.appendChild(createSvgElement('circle', { cx: 320, cy: 140, r: 34, fill: 'none', stroke: project.accent, 'stroke-width': '2', 'stroke-dasharray': '5 4' }));
+      svg.appendChild(createSvgElement('polygon', { points: '328,84 294,146 322,146 312,196 348,132 320,132', fill: project.accent, 'fill-opacity': '0.85' }));
+      break;
+    }
+    default: {
+      svg.appendChild(createSvgElement('rect', { x: 205, y: 74, width: 230, height: 132, rx: '14', fill: project.accent, 'fill-opacity': '0.16', stroke: project.accent, 'stroke-width': '2.2' }));
+      svg.appendChild(createSvgElement('circle', { cx: 255, cy: 122, r: 16, fill: project.accent, 'fill-opacity': '0.55' }));
+      svg.appendChild(createSvgElement('rect', { x: 288, y: 112, width: 112, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.65' }));
+      svg.appendChild(createSvgElement('rect', { x: 288, y: 132, width: 78, height: 8, rx: '4', fill: project.accent, 'fill-opacity': '0.38' }));
+      svg.appendChild(createSvgElement('rect', { x: 239, y: 164, width: 162, height: 18, rx: '9', fill: project.accent, 'fill-opacity': '0.32' }));
+    }
+  }
+
+  return svg;
+}
+
+function renderFilterCounts() {
+  const counts = {
+    all: PROJECTS.length,
+    web: PROJECTS.filter((p) => p.category === 'web').length,
+    crypto: PROJECTS.filter((p) => p.category === 'crypto').length,
+    tools: PROJECTS.filter((p) => p.category === 'tools').length,
+    creative: PROJECTS.filter((p) => p.category === 'creative').length
+  };
+
+  document.querySelectorAll('.filter-btn').forEach((btn) => {
+    const category = btn.dataset.filter;
+    const countEl = btn.querySelector('.filter-count');
+    if (countEl && category in counts) {
+      countEl.textContent = String(counts[category]);
+    }
+    btn.setAttribute('aria-pressed', String(category === currentFilter));
+  });
+}
+
+function renderProjects() {
+  const grid = document.getElementById('projects-grid');
+  if (!grid) return;
+
+  const t = I18N[currentLang];
+  const visible =
+    currentFilter === 'all'
+      ? PROJECTS
+      : PROJECTS.filter((project) => project.category === currentFilter);
+
+  grid.replaceChildren();
+
+  for (const project of visible) {
+    const copy = project[currentLang];
+
+    const card = document.createElement('article');
+    card.className = 'project-card';
+    card.style.setProperty('--card-accent', project.accent);
+
+    const preview = document.createElement('div');
+    preview.className = 'card-preview';
+    preview.appendChild(buildProjectArtwork(project));
+
+    const idx = document.createElement('span');
+    idx.className = 'card-index';
+    idx.textContent = project.index;
+
+    const year = document.createElement('span');
+    year.className = 'card-year';
+    year.textContent = project.year;
+
+    preview.append(idx, year);
+
+    const body = document.createElement('div');
+    body.className = 'card-body';
+
+    const category = document.createElement('span');
+    category.className = 'card-category';
+    category.textContent = copy.categoryLabel;
+
+    const title = document.createElement('h3');
+    title.className = 'card-title';
+    title.textContent = copy.title;
+
+    const summary = document.createElement('p');
+    summary.className = 'card-summary';
+    summary.textContent = copy.summary;
+
+    const tags = document.createElement('ul');
+    tags.className = 'tag-list';
+    tags.setAttribute('role', 'list');
+    for (const tech of project.stack.slice(0, 4)) {
+      const li = document.createElement('li');
+      li.className = 'tag';
+      li.textContent = tech;
+      tags.appendChild(li);
+    }
+
+    const actions = document.createElement('div');
+    actions.className = 'card-actions';
+
+    const detailBtn = document.createElement('button');
+    detailBtn.type = 'button';
+    detailBtn.className = 'card-btn';
+    detailBtn.textContent = t.btnDetails;
+    detailBtn.setAttribute('aria-label', `${t.btnDetails}: ${copy.title}`);
+    detailBtn.addEventListener('click', () => openProjectDialog(project));
+    actions.appendChild(detailBtn);
+
+    if (project.liveUrl) {
+      const liveLink = document.createElement('a');
+      liveLink.className = 'card-btn card-btn--live';
+      liveLink.href = project.liveUrl;
+      liveLink.target = '_blank';
+      liveLink.rel = 'noopener noreferrer';
+      liveLink.textContent = `${t.btnLive} (${project.liveLabel})`;
+      actions.appendChild(liveLink);
+    }
+
+    const repoLink = document.createElement('a');
+    repoLink.className = 'card-btn';
+    repoLink.href = project.repoUrl;
+    repoLink.target = '_blank';
+    repoLink.rel = 'noopener noreferrer';
+    repoLink.textContent = t.btnRepo;
+    repoLink.setAttribute('aria-label', `${t.btnRepo}: ${copy.title}`);
+    actions.appendChild(repoLink);
+
+    body.append(category, title, summary, tags, actions);
+    card.append(preview, body);
+    grid.appendChild(card);
+  }
+}
+
+function openProjectDialog(project) {
+  const dialog = document.getElementById('project-dialog');
+  if (!dialog) return;
+
+  const t = I18N[currentLang];
+  const copy = project[currentLang];
+
+  document.getElementById('dialog-category').textContent = `${project.index} · ${copy.categoryLabel}`;
+  document.getElementById('dialog-title').textContent = copy.title;
+  document.getElementById('dialog-tagline').textContent = copy.tagline;
+  document.getElementById('dialog-summary').textContent = copy.summary;
+  document.getElementById('dialog-highlights-heading').textContent = t.dialogHighlights;
+  document.getElementById('dialog-stack-heading').textContent = t.dialogTech;
+  document.getElementById('dialog-close-btn').setAttribute('aria-label', t.dialogClose);
+
+  const highlightsEl = document.getElementById('dialog-highlights');
+  highlightsEl.replaceChildren();
+  for (const item of copy.highlights) {
+    const li = document.createElement('li');
+    li.textContent = item;
+    highlightsEl.appendChild(li);
+  }
+
+  const stackEl = document.getElementById('dialog-stack');
+  stackEl.replaceChildren();
+  for (const tech of project.stack) {
+    const li = document.createElement('li');
+    li.className = 'tag';
+    li.textContent = tech;
+    stackEl.appendChild(li);
+  }
+
+  const footer = document.getElementById('dialog-footer');
+  footer.replaceChildren();
+
+  if (project.liveUrl) {
+    const live = document.createElement('a');
+    live.className = 'btn btn--primary';
+    live.href = project.liveUrl;
+    live.target = '_blank';
+    live.rel = 'noopener noreferrer';
+    live.textContent = `${t.btnLive} — ${project.liveLabel}`;
+    footer.appendChild(live);
+  }
+
+  const repo = document.createElement('a');
+  repo.className = project.liveUrl ? 'btn btn--secondary' : 'btn btn--primary';
+  repo.href = project.repoUrl;
+  repo.target = '_blank';
+  repo.rel = 'noopener noreferrer';
+  repo.textContent = t.btnRepo;
+  footer.appendChild(repo);
+
+  dialog.showModal();
+}
+
+function applyLanguage(lang) {
+  currentLang = lang;
+  const t = I18N[lang];
+  const html = document.documentElement;
+  html.lang = lang;
+  html.dir = lang === 'fa' ? 'rtl' : 'ltr';
+  document.title = t.pageTitle;
+
+  document.querySelectorAll('[data-i18n]').forEach((node) => {
+    const key = node.dataset.i18n;
+    if (key in t) {
+      node.textContent = t[key];
+    }
+  });
+
+  const langBtn = document.getElementById('lang-toggle');
+  if (langBtn) {
+    langBtn.textContent = t.langSwitch;
+    langBtn.setAttribute('aria-label', t.langAria);
+  }
+
+  renderFilterCounts();
+  renderProjects();
+}
+
+function initFilters() {
+  document.querySelectorAll('.filter-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      currentFilter = btn.dataset.filter || 'all';
+      renderFilterCounts();
+      renderProjects();
+    });
+  });
+}
+
+function initDialog() {
+  const dialog = document.getElementById('project-dialog');
+  const closeBtn = document.getElementById('dialog-close-btn');
+  if (!dialog || !closeBtn) return;
+
+  closeBtn.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) {
+      dialog.close();
+    }
+  });
+}
+
+function initCopyDomain() {
+  const btn = document.getElementById('copy-domain-btn');
+  const feedback = document.getElementById('copy-feedback');
+  if (!btn || !feedback) return;
+
+  btn.addEventListener('click', async () => {
+    const t = I18N[currentLang];
+    try {
+      await navigator.clipboard.writeText('https://mjavadz.cv');
+      feedback.textContent = t.copiedFeedback;
+    } catch {
+      feedback.textContent = t.copyFallback;
+    }
+  });
+}
+
+function initLanguageToggle() {
+  const langBtn = document.getElementById('lang-toggle');
+  if (!langBtn) return;
+
+  langBtn.addEventListener('click', () => {
+    const next = currentLang === 'en' ? 'fa' : 'en';
+    safeStorageSet(STORAGE_LANG_KEY, next);
+    applyLanguage(next);
+  });
+}
+
+initColorSchemeToggle();
+initFilters();
+initDialog();
+initCopyDomain();
+initLanguageToggle();
+applyLanguage(currentLang);
