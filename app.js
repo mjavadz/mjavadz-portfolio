@@ -12,14 +12,15 @@ const I18N = {
     langAria: 'Switch language to Persian',
     themeToDark: 'Switch to dark theme',
     themeToLight: 'Switch to light theme',
-    heroBadge: 'Open to web, Web3 & product engineering work',
+    heroBadge: 'Available for web & Web3 engineering',
     heroTitleBefore: 'Building fast, resilient ',
     heroTitleAccent: 'web products',
     heroTitleAfter: ' from idea to production.',
     heroLead:
       'Full-stack builder behind Rostara, PayVand Protocol, Keep Coffee, and open-source developer tools — shipping React interfaces, DeFi integrations, Chrome extensions, and lean static web experiences.',
     ctaWork: 'Explore Projects',
-    ctaGithub: 'github.com/mjavadz',
+    ctaGithub: 'GitHub',
+    ctaEmail: 'Email Me',
     profileRole: 'Web & Product Developer',
     profileBio: 'The less you know, the more you wonder.',
     statRepos: 'Shipped Repos',
@@ -37,6 +38,7 @@ const I18N = {
     btnDetails: 'Details',
     btnLive: 'Live Site',
     btnRepo: 'GitHub',
+    liveBadge: 'Live',
     stackKicker: 'Engineering',
     stackTitle: 'Capabilities & Stack',
     stackSub: 'Focused on clean UI architecture, accessibility, RTL/LTR precision, and zero-bloat deployment.',
@@ -55,13 +57,12 @@ const I18N = {
     aboutP2:
       'Every project emphasizes practical engineering: fast initial loads, accessible keyboard navigation, clean dark/light theming, and reliable deployment on edge or static infrastructure.',
     contactTitle: 'Connect & Links',
-    contactSub: 'Explore source code, live deployments, or reach out directly.',
+    contactSub: 'Explore source code, live deployments, or reach out directly via email.',
+    linkEmail: 'Email',
     linkGithub: 'GitHub Profile',
-    linkX: 'X / Twitter',
-    linkDomain: 'Portfolio Domain',
-    copyDomainBtn: 'Copy mjavadz.cv',
-    copiedFeedback: 'Copied https://mjavadz.cv to clipboard.',
-    copyFallback: 'Domain: https://mjavadz.cv',
+    copyEmailBtn: 'Copy Email Address',
+    copiedFeedback: 'Copied m.javad.zamani@gmail.com to clipboard.',
+    copyFallback: 'Email: m.javad.zamani@gmail.com',
     footerLeft: 'mjavadz.cv — Crafted with Semantic HTML, Modern CSS & Vanilla JS',
     footerRight: 'Hosted on GitHub Pages',
     dialogHighlights: 'Key Highlights',
@@ -79,14 +80,15 @@ const I18N = {
     langAria: 'تغییر زبان به انگلیسی',
     themeToDark: 'تغییر به حالت تیره',
     themeToLight: 'تغییر به حالت روشن',
-    heroBadge: 'آماده همکاری در پروژه‌های وب، وب۳ و توسعه محصول',
+    heroBadge: 'آماده همکاری در پروژه‌های وب و وب۳',
     heroTitleBefore: 'ساخت محصولات وبِ سریع، دقیق و ',
     heroTitleAccent: 'آماده تولید',
     heroTitleAfter: ' از ایده تا دیپلوی.',
     heroLead:
       'سازنده وب‌اپلیکیشن‌ها و ابزارهایی مثل رُستارا، پروتکل پی‌وند، کیپ کافی و افزونه‌های متن‌باز — از رابط‌های React و داشبوردهای کریپتو تا اکستنشن کروم و سایت‌های استاتیک فوق‌سریع.',
     ctaWork: 'مشاهده پروژه‌ها',
-    ctaGithub: 'گیتهاب mjavadz',
+    ctaGithub: 'گیتهاب',
+    ctaEmail: 'ایمیل مستقیم',
     profileRole: 'توسعه‌دهنده وب و محصول',
     profileBio: 'هرچه کمتر بدانی، بیشتر شگفت‌زده می‌شوی.',
     statRepos: 'ریپوی عمومی',
@@ -104,6 +106,7 @@ const I18N = {
     btnDetails: 'جزئیات',
     btnLive: 'مشاهده سایت',
     btnRepo: 'سورس گیتهاب',
+    liveBadge: 'آنلاین',
     stackKicker: 'توانمندی‌های فنی',
     stackTitle: 'تخصص و پشته فناوری',
     stackSub: 'تمرکز بر معماری تمیز فرانت‌اند، دسترس‌پذیری، پشتیبانی دقیق از فارسی RTL و دیپلوی سریع.',
@@ -122,13 +125,12 @@ const I18N = {
     aboutP2:
       'در تمام پروژه‌ها تمرکز اصلی روی سرعت بارگذاری بالا، تجربه کاربری روان در موبایل و دسکتاپ، تم روشن و تاریک استاندارد و کدنویسی قابل نگهداری است.',
     contactTitle: 'راه‌های ارتباطی',
-    contactSub: 'برای بررسی سورس‌کدها، دیدن نمونه‌های زنده یا ارتباط مستقیم از لینک‌های زیر استفاده کنید.',
+    contactSub: 'برای بررسی سورس‌کدها، دیدن نمونه‌های زنده یا ارتباط مستقیم از ایمیل استفاده کنید.',
+    linkEmail: 'ایمیل مستقیم',
     linkGithub: 'پروفایل گیتهاب',
-    linkX: 'حساب X / توییتر',
-    linkDomain: 'دامنه پورتفولیو',
-    copyDomainBtn: 'کپی آدرس mjavadz.cv',
-    copiedFeedback: 'آدرس https://mjavadz.cv در کلیپ‌بورد کپی شد.',
-    copyFallback: 'آدرس: https://mjavadz.cv',
+    copyEmailBtn: 'کپی آدرس ایمیل',
+    copiedFeedback: 'ایمیل m.javad.zamani@gmail.com در کلیپ‌بورد کپی شد.',
+    copyFallback: 'ایمیل: m.javad.zamani@gmail.com',
     footerLeft: 'mjavadz.cv — ساخته‌شده با HTML معنایی، CSS مدرن و جاوااسکریپت',
     footerRight: 'میزبانی‌شده روی GitHub Pages',
     dialogHighlights: 'ویژگی‌های کلیدی',
@@ -404,9 +406,20 @@ function renderProjects() {
     const body = document.createElement('div');
     body.className = 'card-body';
 
+    const metaRow = document.createElement('div');
+    metaRow.className = 'card-meta-row';
+
     const category = document.createElement('span');
     category.className = 'card-category';
     category.textContent = copy.categoryLabel;
+    metaRow.appendChild(category);
+
+    if (project.liveUrl) {
+      const liveIndicator = document.createElement('span');
+      liveIndicator.className = 'live-indicator';
+      liveIndicator.textContent = t.liveBadge;
+      metaRow.appendChild(liveIndicator);
+    }
 
     const title = document.createElement('h3');
     title.className = 'card-title';
@@ -456,7 +469,7 @@ function renderProjects() {
     repoLink.setAttribute('aria-label', `${t.btnRepo}: ${copy.title}`);
     actions.appendChild(repoLink);
 
-    body.append(category, title, summary, tags, actions);
+    body.append(metaRow, title, summary, tags, actions);
     card.append(preview, body);
     grid.appendChild(card);
   }
@@ -566,15 +579,15 @@ function initDialog() {
   });
 }
 
-function initCopyDomain() {
-  const btn = document.getElementById('copy-domain-btn');
+function initCopyEmail() {
+  const btn = document.getElementById('copy-email-btn');
   const feedback = document.getElementById('copy-feedback');
   if (!btn || !feedback) return;
 
   btn.addEventListener('click', async () => {
     const t = I18N[currentLang];
     try {
-      await navigator.clipboard.writeText('https://mjavadz.cv');
+      await navigator.clipboard.writeText('m.javad.zamani@gmail.com');
       feedback.textContent = t.copiedFeedback;
     } catch {
       feedback.textContent = t.copyFallback;
@@ -596,6 +609,6 @@ function initLanguageToggle() {
 initColorSchemeToggle();
 initFilters();
 initDialog();
-initCopyDomain();
+initCopyEmail();
 initLanguageToggle();
 applyLanguage(currentLang);
