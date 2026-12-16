@@ -17,7 +17,7 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mjavadz.cv/">
-  <meta property="og:title" content="mjavadz — Web Developer &amp; Product Builder">
+  <meta property="og:title" content="mjavadz — Web Architecture, From Idea to Live Product">
   <meta property="og:description" content="Selected websites, DeFi interfaces, Chrome extensions, and developer tools built by mjavadz.">
 
   <!-- Resource hints for web fonts -->
@@ -47,10 +47,11 @@
 <body>
   <div class="page-grid-bg" aria-hidden="true"></div>
   <div class="hero-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <a href="#hero-heading" class="skip-link visually-hidden" data-i18n="skipLink">Skip to main content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container header-shell">
       <a href="#top" class="brand">
         <span class="brand-mark" aria-hidden="true">
           <svg width="24" height="24" viewBox="0 0 64 64" fill="none">
@@ -61,7 +62,7 @@
         </span>
         <span class="brand-text">
           <span class="brand-name">mjavadz</span>
-          <span class="brand-domain">mjavadz.cv</span>
+          <span class="brand-domain" dir="ltr">mjavadz.cv</span>
         </span>
       </a>
 
@@ -75,7 +76,16 @@
       </nav>
 
       <div class="header-actions">
+        <button id="cmd-trigger" type="button" class="cmd-btn" aria-label="Open quick jump">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <span class="cmd-label" data-i18n="cmdLabel">Jump</span>
+          <kbd class="cmd-kbd" dir="ltr">⌘K</kbd>
+        </button>
+
         <button id="lang-toggle" type="button" class="lang-btn" aria-label="Switch language to Persian">فارسی</button>
+
         <button id="theme-toggle" type="button" class="icon-btn theme-toggle">
           <span class="theme-option theme-option--dark">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -96,9 +106,9 @@
   </header>
 
   <main id="main-content">
-    <section id="top" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
+    <section id="top" class="hero" tabindex="-1">
+      <div class="container hero-bento">
+        <div class="hero-stage">
           <div class="status-badge">
             <span class="status-dot" aria-hidden="true"></span>
             <span data-i18n="heroBadge">Available for web &amp; Web3 engineering</span>
@@ -130,54 +140,68 @@
           </div>
         </div>
 
-        <aside class="profile-card" aria-label="Developer summary">
-          <div class="profile-head">
-            <img
-              class="profile-avatar"
-              src="https://avatars.githubusercontent.com/u/44606616?v=4"
-              alt="mjavadz GitHub avatar"
-              width="56"
-              height="56"
-              fetchpriority="high"
-            >
-            <div>
-              <div class="brand-name" data-i18n="profileRole">Web &amp; Product Developer</div>
-              <div class="profile-handle"><bdi dir="ltr">@mjavadz · mjavadz.cv</bdi></div>
+        <aside class="hero-aside" aria-label="Developer summary">
+          <div class="bento-card profile-card">
+            <div class="profile-head">
+              <img
+                class="profile-avatar"
+                src="https://avatars.githubusercontent.com/u/44606616?v=4"
+                alt="mjavadz GitHub avatar"
+                width="56"
+                height="56"
+                fetchpriority="high"
+              >
+              <div>
+                <div class="brand-name" data-i18n="profileRole">Web &amp; Product Developer</div>
+                <div class="profile-handle"><bdi dir="ltr">@mjavadz · mjavadz.cv</bdi></div>
+              </div>
+            </div>
+
+            <p class="profile-quote" data-i18n="profileBio">The less you know, the more you wonder.</p>
+
+            <div class="profile-stats">
+              <div class="stat-item">
+                <span class="stat-value">11</span>
+                <span class="stat-label" data-i18n="statProjects">Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">08</span>
+                <span class="stat-label" data-i18n="statLive">Live Sites</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value" dir="ltr">TS/JS</span>
+                <span class="stat-label" data-i18n="statFocus">Core Stack</span>
+              </div>
             </div>
           </div>
 
-          <p class="card-summary" data-i18n="profileBio">The less you know, the more you wonder.</p>
-
-          <div class="profile-meta-row">
-            <a href="mailto:m.javad.zamani@gmail.com" class="profile-email" dir="ltr">m.javad.zamani@gmail.com</a>
-          </div>
-
-          <div class="profile-stats">
-            <div class="stat-item">
-              <span class="stat-value">11</span>
-              <span class="stat-label" data-i18n="statProjects">Projects</span>
+          <div class="bento-card radar-card">
+            <div class="radar-head">
+              <span class="section-kicker radar-kicker" data-i18n="radarTitle">Core Toolchain</span>
+              <span class="radar-domain" dir="ltr">2026</span>
             </div>
-            <div class="stat-item">
-              <span class="stat-value">08</span>
-              <span class="stat-label" data-i18n="statLive">Live Sites</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-value">TS/JS</span>
-              <span class="stat-label" data-i18n="statFocus">Core Stack</span>
-            </div>
+            <ul class="radar-chips" role="list">
+              <li class="radar-chip">React 19</li>
+              <li class="radar-chip">TypeScript</li>
+              <li class="radar-chip">Tailwind v4</li>
+              <li class="radar-chip">Web3 / DEX</li>
+              <li class="radar-chip">Cloudflare</li>
+              <li class="radar-chip">Chrome MV3</li>
+              <li class="radar-chip">FastAPI</li>
+            </ul>
           </div>
         </aside>
       </div>
     </section>
 
-    <section id="projects" class="section">
+    <section id="projects" class="section" tabindex="-1">
       <div class="container">
         <div class="section-header">
           <div>
             <span class="section-kicker" data-i18n="projectsKicker">Selected Work</span>
-            <h2 class="section-title" data-i18n="projectsTitle">Projects from GitHub</h2>
+            <h2 class="section-title" data-i18n="projectsTitle">Selected Projects</h2>
             <p class="section-sub" data-i18n="projectsSub">
-              Real repositories built, shipped, and maintained under github.com/mjavadz — spanning production storefronts, DeFi interfaces, browser extensions, and Telegram Mini Apps.
+              Production websites, multi-chain DeFi interfaces, browser extensions, and developer tools built and shipped by mjavadz.
             </p>
           </div>
 
@@ -209,7 +233,7 @@
       </div>
     </section>
 
-    <section id="capabilities" class="section">
+    <section id="capabilities" class="section" tabindex="-1">
       <div class="container">
         <div class="section-header">
           <div>
@@ -222,7 +246,7 @@
         </div>
 
         <div class="stack-grid">
-          <article class="stack-card">
+          <article class="bento-card stack-card">
             <div class="stack-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
             </div>
@@ -230,7 +254,7 @@
             <p class="stack-desc" data-i18n="stack1Desc">React 19, TypeScript, Vite, Tailwind CSS, responsive CSS Grid/Flexbox, and bilingual RTL/LTR i18n.</p>
           </article>
 
-          <article class="stack-card">
+          <article class="bento-card stack-card">
             <div class="stack-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
             </div>
@@ -238,7 +262,7 @@
             <p class="stack-desc" data-i18n="stack2Desc">Non-custodial DEX flows across EVM, Solana &amp; TON, Lightweight Charts, and real-time asset dashboards.</p>
           </article>
 
-          <article class="stack-card">
+          <article class="bento-card stack-card">
             <div class="stack-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 9h6v6H9z"/></svg>
             </div>
@@ -246,7 +270,7 @@
             <p class="stack-desc" data-i18n="stack3Desc">Manifest V3 Chrome extensions with Background Service Workers, Python FastAPI services, and Telegram Mini Apps.</p>
           </article>
 
-          <article class="stack-card">
+          <article class="bento-card stack-card">
             <div class="stack-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
             </div>
@@ -257,9 +281,9 @@
       </div>
     </section>
 
-    <section id="about" class="section">
+    <section id="about" class="section" tabindex="-1">
       <div class="container about-grid">
-        <div class="about-panel">
+        <div class="bento-card about-panel">
           <span class="section-kicker" data-i18n="aboutKicker">Background</span>
           <h2 class="section-title" data-i18n="aboutTitle">About mjavadz</h2>
           <p class="about-lead" data-i18n="aboutP1">
@@ -272,7 +296,7 @@
           </ul>
         </div>
 
-        <div id="contact" class="contact-panel">
+        <div id="contact" class="bento-card contact-panel" tabindex="-1">
           <h2 class="section-title" data-i18n="contactTitle">Connect</h2>
 
           <div class="social-icon-grid" role="group" aria-label="Social links">
@@ -357,6 +381,7 @@
     </div>
   </footer>
 
+  <!-- Project Details Modal -->
   <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
     <div class="dialog-header">
       <div>
@@ -384,6 +409,23 @@
     </div>
 
     <div id="dialog-footer" class="dialog-footer"></div>
+  </dialog>
+
+  <!-- Command Palette / Quick Jump Modal -->
+  <dialog id="cmd-dialog" class="cmd-dialog" aria-labelledby="cmd-dialog-title">
+    <div class="cmd-head">
+      <label for="cmd-input" class="visually-hidden" id="cmd-dialog-title" data-i18n="cmdDialogTitle">Quick jump to projects</label>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+      </svg>
+      <input id="cmd-input" class="cmd-input" type="search" autocomplete="off" placeholder="Search projects, stack, or actions...">
+      <button id="cmd-close-btn" type="button" class="icon-btn" aria-label="Close quick jump">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <ul id="cmd-results" class="cmd-results" role="list"></ul>
   </dialog>
 
   <script type="module" src="./app.js"></script>

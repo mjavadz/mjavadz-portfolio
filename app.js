@@ -8,6 +8,11 @@ const I18N = {
     navStack: 'Capabilities',
     navAbout: 'About',
     navContact: 'Contact',
+    cmdLabel: 'Jump',
+    cmdAria: 'Open quick jump (Command K)',
+    cmdPlaceholder: 'Search projects, stack, or sections...',
+    cmdDialogTitle: 'Quick jump to projects',
+    cmdEmpty: 'No matching projects found.',
     langSwitch: 'فارسی',
     langAria: 'Switch language to Persian',
     themeToDark: 'Switch to dark theme',
@@ -26,6 +31,7 @@ const I18N = {
     statProjects: 'Projects',
     statLive: 'Live Sites',
     statFocus: 'Core Stack',
+    radarTitle: 'Core Toolchain',
     projectsKicker: 'Selected Work',
     projectsTitle: 'Selected Projects',
     projectsSub:
@@ -69,6 +75,11 @@ const I18N = {
     navStack: 'مهارت‌ها',
     navAbout: 'درباره من',
     navContact: 'تماس',
+    cmdLabel: 'جستجو',
+    cmdAria: 'باز کردن جستجوی سریع',
+    cmdPlaceholder: 'جستجوی پروژه، تکنولوژی یا بخش...',
+    cmdDialogTitle: 'پرش سریع به پروژه‌ها',
+    cmdEmpty: 'پروژه‌ای با این عبارت پیدا نشد.',
     langSwitch: 'EN',
     langAria: 'تغییر زبان به انگلیسی',
     themeToDark: 'تغییر به حالت تیره',
@@ -87,6 +98,7 @@ const I18N = {
     statProjects: 'پروژه منتخب',
     statLive: 'سایت آنلاین',
     statFocus: 'تکنولوژی اصلی',
+    radarTitle: 'ابزارهای اصلی',
     projectsKicker: 'نمونه‌کارهای منتخب',
     projectsTitle: 'پروژه‌ها و وب‌سایت‌ها',
     projectsSub:
@@ -230,7 +242,6 @@ function buildProjectArtwork(project) {
   });
   svg.appendChild(bg);
 
-  // Architectural guide lines
   for (let x = 80; x < 640; x += 80) {
     svg.appendChild(
       createSvgElement('line', {
@@ -258,7 +269,6 @@ function buildProjectArtwork(project) {
     );
   }
 
-  // Distinct geometric signature per project
   switch (project.id) {
     case 'rostara': {
       svg.appendChild(createSvgElement('circle', { cx: 320, cy: 140, r: 78, fill: 'none', stroke: project.accent, 'stroke-width': '2.5', 'stroke-opacity': '0.7' }));
@@ -356,6 +366,16 @@ function buildProjectArtwork(project) {
   return svg;
 }
 
+function getPreviewAddress(project) {
+  if (project.liveLabel && project.liveLabel !== 'GitHub Pages') {
+    return project.liveLabel;
+  }
+  if (project.liveUrl) {
+    return project.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '');
+  }
+  return `github.com/mjavadz/${project.id}`;
+}
+
 function renderFilterCounts() {
   const counts = {
     all: PROJECTS.length,
@@ -387,16 +407,37 @@ function renderProjects() {
 
   grid.replaceChildren();
 
-  for (const project of visible) {
+  visible.forEach((project, idx) => {
     const copy = project[currentLang];
+    const isFeatured = currentFilter === 'all' && idx === 0;
 
     const card = document.createElement('article');
-    card.className = 'project-card';
+    card.className = isFeatured ? 'bento-card project-card project-card--featured' : 'bento-card project-card';
     card.style.setProperty('--card-accent', project.accent);
 
     const preview = document.createElement('div');
     preview.className = 'card-preview';
-    preview.appendChild(buildProjectArtwork(project));
+
+    const chrome = document.createElement('div');
+    chrome.className = 'browser-chrome';
+    chrome.setAttribute('aria-hidden', 'true');
+
+    const dots = document.createElement('div');
+    dots.className = 'browser-dots';
+    dots.append(document.createElement('span'), document.createElement('span'), document.createElement('span'));
+
+    const urlPill = document.createElement('span');
+    urlPill.className = 'browser-url';
+    urlPill.setAttribute('dir', 'ltr');
+    urlPill.textContent = getPreviewAddress(project);
+
+    chrome.append(dots, urlPill);
+
+    const canvas = document.createElement('div');
+    canvas.className = 'preview-canvas';
+    canvas.appendChild(buildProjectArtwork(project));
+
+    preview.append(chrome, canvas);
 
     const body = document.createElement('div');
     body.className = 'card-body';
@@ -424,6 +465,20 @@ function renderProjects() {
     summary.className = 'card-summary';
     summary.textContent = copy.summary;
 
+    const bodyNodes = [metaRow, title, summary];
+
+    if (isFeatured && copy.highlights?.length) {
+      const highlightList = document.createElement('ul');
+      highlightList.className = 'card-highlights';
+      highlightList.setAttribute('role', 'list');
+      for (const item of copy.highlights.slice(0, 2)) {
+        const li = document.createElement('li');
+        li.textContent = item;
+        highlightList.appendChild(li);
+      }
+      bodyNodes.push(highlightList);
+    }
+
     const tags = document.createElement('ul');
     tags.className = 'tag-list';
     tags.setAttribute('role', 'list');
@@ -433,6 +488,7 @@ function renderProjects() {
       li.textContent = tech;
       tags.appendChild(li);
     }
+    bodyNodes.push(tags);
 
     const actions = document.createElement('div');
     actions.className = 'card-actions';
@@ -466,10 +522,11 @@ function renderProjects() {
       actions.appendChild(repoLink);
     }
 
-    body.append(metaRow, title, summary, tags, actions);
+    bodyNodes.push(actions);
+    body.append(...bodyNodes);
     card.append(preview, body);
     grid.appendChild(card);
-  }
+  });
 }
 
 function openProjectDialog(project) {
@@ -551,8 +608,19 @@ function applyLanguage(lang) {
     langBtn.setAttribute('aria-label', t.langAria);
   }
 
+  const cmdTrigger = document.getElementById('cmd-trigger');
+  if (cmdTrigger) {
+    cmdTrigger.setAttribute('aria-label', t.cmdAria);
+  }
+
+  const cmdInput = document.getElementById('cmd-input');
+  if (cmdInput) {
+    cmdInput.placeholder = t.cmdPlaceholder;
+  }
+
   renderFilterCounts();
   renderProjects();
+  renderCommandResults(cmdInput ? cmdInput.value : '');
 }
 
 function initFilters() {
@@ -578,6 +646,144 @@ function initDialog() {
   });
 }
 
+function initPointerSpotlight() {
+  if (!window.matchMedia('(hover: hover)').matches) return;
+
+  document.addEventListener('pointermove', (event) => {
+    const card = event.target instanceof Element ? event.target.closest('.bento-card') : null;
+    if (!card) return;
+    const rect = card.getBoundingClientRect();
+    card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+    card.style.setProperty('--my', `${event.clientY - rect.top}px`);
+  });
+}
+
+function initScrollspy() {
+  const navLinks = document.querySelectorAll('.primary-nav a');
+  if (!navLinks.length) return;
+
+  if (CSS.supports('scroll-target-group: auto')) {
+    const syncAriaCurrent = () => {
+      const active = document.querySelector('.primary-nav a:target-current');
+      navLinks.forEach((link) => {
+        link.setAttribute('aria-current', link === active ? 'true' : 'false');
+      });
+    };
+    syncAriaCurrent();
+    document.addEventListener('scrollend', syncAriaCurrent);
+    return;
+  }
+
+  const targets = ['#projects', '#capabilities', '#about', '#contact']
+    .map((sel) => document.querySelector(sel))
+    .filter(Boolean);
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach((link) => {
+            const isActive = link.getAttribute('href') === `#${id}`;
+            link.classList.toggle('target-current', isActive);
+            link.setAttribute('aria-current', String(isActive));
+          });
+        }
+      }
+    },
+    { rootMargin: '-45% 0px -45% 0px', threshold: 0 }
+  );
+
+  targets.forEach((el) => observer.observe(el));
+}
+
+function renderCommandResults(query = '') {
+  const list = document.getElementById('cmd-results');
+  const dialog = document.getElementById('cmd-dialog');
+  if (!list || !dialog) return;
+
+  const t = I18N[currentLang];
+  const q = query.trim().toLowerCase();
+  const matches = PROJECTS.filter((project) => {
+    if (!q) return true;
+    const copy = project[currentLang];
+    return (
+      copy.title.toLowerCase().includes(q) ||
+      copy.tagline.toLowerCase().includes(q) ||
+      project.stack.some((s) => s.toLowerCase().includes(q))
+    );
+  });
+
+  list.replaceChildren();
+
+  if (!matches.length) {
+    const empty = document.createElement('li');
+    empty.className = 'card-summary';
+    empty.style.padding = '0.85rem';
+    empty.textContent = t.cmdEmpty;
+    list.appendChild(empty);
+    return;
+  }
+
+  for (const project of matches) {
+    const copy = project[currentLang];
+    const li = document.createElement('li');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'cmd-item-btn';
+
+    const left = document.createElement('span');
+    left.textContent = copy.title;
+
+    const right = document.createElement('span');
+    right.className = 'cmd-item-meta';
+    right.textContent = project.liveLabel || copy.categoryLabel;
+
+    btn.append(left, right);
+    btn.addEventListener('click', () => {
+      dialog.close();
+      openProjectDialog(project);
+    });
+    li.appendChild(btn);
+    list.appendChild(li);
+  }
+}
+
+function initCommandPalette() {
+  const trigger = document.getElementById('cmd-trigger');
+  const dialog = document.getElementById('cmd-dialog');
+  const closeBtn = document.getElementById('cmd-close-btn');
+  const input = document.getElementById('cmd-input');
+  if (!trigger || !dialog || !closeBtn || !input) return;
+
+  const openCmd = () => {
+    input.value = '';
+    renderCommandResults('');
+    dialog.showModal();
+    input.focus();
+  };
+
+  trigger.addEventListener('click', openCmd);
+  closeBtn.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) {
+      dialog.close();
+    }
+  });
+  input.addEventListener('input', () => renderCommandResults(input.value));
+
+  document.addEventListener('keydown', (event) => {
+    if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+      event.preventDefault();
+      if (dialog.open) {
+        dialog.close();
+      } else {
+        openCmd();
+      }
+    }
+  });
+}
+
 function initLanguageToggle() {
   const langBtn = document.getElementById('lang-toggle');
   if (!langBtn) return;
@@ -592,5 +798,8 @@ function initLanguageToggle() {
 initColorSchemeToggle();
 initFilters();
 initDialog();
+initPointerSpotlight();
+initScrollspy();
+initCommandPalette();
 initLanguageToggle();
 applyLanguage(currentLang);
