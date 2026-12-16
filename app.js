@@ -2,12 +2,13 @@ import { PROJECTS } from './data/projects.js';
 
 const I18N = {
   en: {
-    pageTitle: 'mjavadz — Web Architecture, From Idea to Live Product | mjavadz.cv',
+    pageTitle: 'mjavadz — Crafting High-Impact Web & Web3 Products',
     skipLink: 'Skip to main content',
-    navProjects: 'Projects',
-    navStack: 'Capabilities',
+    brandRole: 'Product Engineer',
+    navProjects: 'Work',
+    navStack: 'Expertise',
     navAbout: 'About',
-    navContact: 'Contact',
+    navContact: 'Connect',
     cmdLabel: 'Jump',
     cmdAria: 'Open quick jump (Command K)',
     cmdPlaceholder: 'Search projects, stack, or sections...',
@@ -17,13 +18,13 @@ const I18N = {
     langAria: 'Switch language to Persian',
     themeToDark: 'Switch to dark theme',
     themeToLight: 'Switch to light theme',
-    heroBadge: 'Available for web & Web3 engineering',
-    heroTitleLine1: 'Engineering fast,',
-    heroTitleLine2: 'intentional web products',
+    heroBadge: 'Available for web & Web3 builds',
+    heroTitleLine1: 'Crafting fast,',
+    heroTitleLine2: 'high-impact web products',
     heroTitleLine3: 'built to ship.',
     heroLead:
-      'Full-stack developer crafting React interfaces, multi-chain DeFi flows, Chrome extensions, and fast static sites — engineered with clean architecture from first pixel to live domain.',
-    ctaWork: 'Explore Projects',
+      'Design-minded engineer building React web apps, e-commerce platforms, DeFi interfaces, and Chrome extensions — focused on speed, craft, and clean execution.',
+    ctaWork: 'View Selected Work',
     ctaGithub: 'GitHub',
     ctaEmail: 'Email Me',
     profileRole: 'Web & Product Developer',
@@ -32,49 +33,52 @@ const I18N = {
     statLive: 'Live Sites',
     statFocus: 'Core Stack',
     radarTitle: 'Core Toolchain',
+    radarBadge: 'Production Stack',
     projectsKicker: 'Selected Work',
-    projectsTitle: 'Selected Projects',
+    projectsTitle: 'Projects & Products',
     projectsSub:
-      'Production websites, multi-chain DeFi interfaces, browser extensions, and developer tools built and shipped by mjavadz.',
+      'Commercial websites, DeFi interfaces, browser extensions, and developer tools designed and shipped from scratch.',
     filterAll: 'All',
     filterWeb: 'Web Apps',
     filterCrypto: 'Crypto & DeFi',
     filterTools: 'Tools & Bots',
     filterCreative: 'Art & Showcase',
+    featuredBadge: 'Featured',
     btnDetails: 'Details',
     btnLive: 'Live Site',
     btnRepo: 'GitHub',
     liveBadge: 'Live',
-    stackKicker: 'Engineering',
-    stackTitle: 'Capabilities & Stack',
-    stackSub: 'Focused on clean UI architecture, accessibility, RTL/LTR precision, and zero-bloat deployment.',
-    stack1Title: 'Frontend Systems',
-    stack1Desc: 'React 19, TypeScript, Vite, Tailwind CSS, responsive CSS Grid/Flexbox, and bilingual RTL/LTR i18n.',
-    stack2Title: 'Web3 & Markets',
-    stack2Desc: 'Non-custodial DEX flows across EVM, Solana & TON, Lightweight Charts, and real-time asset dashboards.',
-    stack3Title: 'Extensions & Bots',
-    stack3Desc: 'Manifest V3 Chrome extensions with Background Service Workers, Python FastAPI services, and Telegram Mini Apps.',
-    stack4Title: 'Edge & Static Hosting',
-    stack4Desc: 'GitHub Pages, Cloudflare Pages & Functions, SEO metadata, JSON-LD, and performance-first static delivery.',
+    stackKicker: 'Expertise',
+    stackTitle: 'Skills & Architecture',
+    stackSub: 'Focused on clean UI engineering, fast load times, and responsive clarity across desktop and mobile.',
+    stack1Title: 'UI & Frontend Engineering',
+    stack1Desc: 'React 19, TypeScript, Vite, and Tailwind CSS — built with responsive grids and bilingual RTL/LTR precision.',
+    stack2Title: 'Web3 & Live Dashboards',
+    stack2Desc: 'Non-custodial DEX interfaces across EVM, Solana & TON paired with interactive Lightweight Charts.',
+    stack3Title: 'Extensions & Automation',
+    stack3Desc: 'Privacy-first Chrome MV3 extensions with background workers, FastAPI backends, and Telegram Mini Apps.',
+    stack4Title: 'Performance, SEO & Edge',
+    stack4Desc: 'Static & edge delivery on GitHub Pages and Cloudflare with Schema.org JSON-LD and Core Web Vitals tuning.',
     aboutKicker: 'Background',
-    aboutTitle: 'About mjavadz',
+    aboutTitle: 'About Me',
     aboutP1:
-      'I design and engineer end-to-end digital products — from high-conversion commercial storefronts to multi-chain DeFi interfaces and privacy-first browser tools.',
-    aboutBullet1: 'Clean, accessible UI architecture with native light/dark theming and crisp RTL/LTR precision.',
-    aboutBullet2: 'Performance-first delivery across static sites, edge functions, and full-stack web applications.',
-    aboutBullet3: 'Practical engineering focused on maintainability, real-world speed, and reliable deployment.',
+      'I take digital products from visual direction and interface design all the way to clean code and live deployment — from modern storefronts to Web3 protocols.',
+    aboutBullet1: 'Accessible interfaces with adaptive light/dark themes and seamless bilingual RTL/LTR support.',
+    aboutBullet2: 'Fast, lightweight delivery tuned for real-world mobile and desktop performance.',
+    aboutBullet3: 'Maintainable architecture backed by modern web standards and reliable hosting.',
     contactTitle: 'Connect',
     dialogHighlights: 'Key Highlights',
     dialogTech: 'Tech Stack',
     dialogClose: 'Close dialog'
   },
   fa: {
-    pageTitle: 'mjavadz — معماری وب؛ از ایده تا محصول زنده | mjavadz.cv',
+    pageTitle: 'mjavadz — طراحی و مهندسی محصولات وب و وب۳',
     skipLink: 'پرش به محتوای اصلی',
-    navProjects: 'پروژه‌ها',
-    navStack: 'مهارت‌ها',
+    brandRole: 'مهندس محصول وب',
+    navProjects: 'نمونه‌کارها',
+    navStack: 'تخصص‌ها',
     navAbout: 'درباره من',
-    navContact: 'تماس',
+    navContact: 'ارتباط',
     cmdLabel: 'جستجو',
     cmdAria: 'باز کردن جستجوی سریع',
     cmdPlaceholder: 'جستجوی پروژه، تکنولوژی یا بخش...',
@@ -84,52 +88,54 @@ const I18N = {
     langAria: 'تغییر زبان به انگلیسی',
     themeToDark: 'تغییر به حالت تیره',
     themeToLight: 'تغییر به حالت روشن',
-    heroBadge: 'آماده همکاری در پروژه‌های وب و وب۳',
-    heroTitleLine1: 'معماری و ساخت',
-    heroTitleLine2: 'محصولات وبِ سریع و ماندگار',
-    heroTitleLine3: 'از ایده تا استقرار نهایی.',
+    heroBadge: 'در دسترس برای پروژه‌های وب و وب۳',
+    heroTitleLine1: 'ساخت محصولات وبِ',
+    heroTitleLine2: 'سریع، دقیق و ماندگار',
+    heroTitleLine3: 'از ایده تا اجرا.',
     heroLead:
-      'طراحی و توسعه رابط‌های React، پلتفرم‌های فروشگاهی، پروتکل‌های دیفای و افزونه‌های مرورگر — با تمرکز بر سرعت واقعی، دیزاین دقیق و استقرار پایدار.',
-    ctaWork: 'مشاهده پروژه‌ها',
+      'طراحی و پیاده‌سازی وب‌اپلیکیشن‌ها، فروشگاه‌های آنلاین، رابط‌های دیفای و ابزارهای مرورگر — با تمرکز بر سرعت بالا، تجربه کاربری تمیز و اجرای بی‌نقص.',
+    ctaWork: 'مشاهده نمونه‌کارها',
     ctaGithub: 'گیتهاب',
-    ctaEmail: 'ایمیل مستقیم',
-    profileRole: 'توسعه‌دهنده وب و محصول',
-    profileBio: 'هرچه کمتر بدانی، بیشتر شگفت‌زده می‌شوی.',
-    statProjects: 'پروژه منتخب',
+    ctaEmail: 'ارسال ایمیل',
+    profileRole: 'طراح و توسعه‌دهنده وب',
+    profileBio: 'هر چه کمتر بدانی، شگفتی بیشتر است.',
+    statProjects: 'پروژه فعال',
     statLive: 'سایت آنلاین',
     statFocus: 'تکنولوژی اصلی',
-    radarTitle: 'ابزارهای اصلی',
-    projectsKicker: 'نمونه‌کارهای منتخب',
-    projectsTitle: 'پروژه‌ها و وب‌سایت‌ها',
+    radarTitle: 'ابزارهای کلیدی',
+    radarBadge: 'پشته تولید',
+    projectsKicker: 'نمونه‌کارها',
+    projectsTitle: 'پروژه‌ها و محصولات',
     projectsSub:
-      'مجموعه‌ای از وب‌سایت‌های تجاری، وب‌اپلیکیشن‌ها و ابزارهای متن‌باز ساخته‌شده توسط mjavadz همراه با لینک دمو و سورس‌کد.',
+      'وب‌سایت‌های تجاری، پلتفرم‌های دیفای و ابزارهایی که از صفر طراحی، کدنویسی و منتشر کرده‌ام.',
     filterAll: 'همه',
     filterWeb: 'وب‌اپ و فروشگاه',
     filterCrypto: 'کریپتو و دیفای',
     filterTools: 'ابزار و ربات',
     filterCreative: 'هنر و نمایشگاهی',
+    featuredBadge: 'پروژه شاخص',
     btnDetails: 'جزئیات',
     btnLive: 'مشاهده سایت',
     btnRepo: 'سورس گیتهاب',
     liveBadge: 'آنلاین',
-    stackKicker: 'توانمندی‌های فنی',
-    stackTitle: 'تخصص و پشته فناوری',
-    stackSub: 'تمرکز بر معماری تمیز فرانت‌اند، دسترس‌پذیری، پشتیبانی دقیق از فارسی RTL و دیپلوی سریع.',
-    stack1Title: 'سیستم‌های فرانت‌اند',
-    stack1Desc: 'توسعه با React 19، TypeScript، Vite، Tailwind CSS و پیاده‌سازی دوزبانه دقیق RTL/LTR.',
-    stack2Title: 'وب۳ و بازارهای مالی',
-    stack2Desc: 'رابط‌های سواپ غیرحضانتی روی شبکه‌های EVM، سولانا و TON، نمودارهای مالی و داشبوردهای لحظه‌ای.',
+    stackKicker: 'تخصص‌ها',
+    stackTitle: 'مهارت‌ها و ابزارها',
+    stackSub: 'معماری تمیز فرانت‌اند، سرعت بارگذاری بالا و تجربه کاربری دقیق در موبایل و دسکتاپ.',
+    stack1Title: 'رابط کاربری و فرانت‌اند',
+    stack1Desc: 'توسعه با React 19، TypeScript، Vite و Tailwind CSS با چیدمان واکنش‌گرا و دوزبانه.',
+    stack2Title: 'وب۳ و داشبوردهای مالی',
+    stack2Desc: 'طراحی رابط‌های غیرحضانتی روی EVM، سولانا و TON همراه با نمودارهای لحظه‌ای.',
     stack3Title: 'اکستنشن و ربات تلگرام',
-    stack3Desc: 'افزونه‌های Manifest V3 کروم با Service Worker، بک‌اند FastAPI پایتون و مینی‌اپ تلگرام.',
-    stack4Title: 'میزبانی ابری و استاتیک',
-    stack4Desc: 'راه‌اندازی و دیپلوی روی GitHub Pages و Cloudflare Pages/Functions با سئو و سرعت بالا.',
+    stack3Desc: 'ساخت افزونه‌های مرورگر (MV3)، سرویس‌های FastAPI پایتون و مینی‌اپ‌های تلگرام.',
+    stack4Title: 'عملکرد، سئو و استقرار',
+    stack4Desc: 'میزبانی سریع روی GitHub Pages و Cloudflare با سئوی ساختاری و بهینه‌سازی Core Web Vitals.',
     aboutKicker: 'معرفی',
     aboutTitle: 'درباره من',
     aboutP1:
-      'محصولات دیجیتال را از طراحی هویت بصری و رابط کاربری تا پیاده‌سازی فنی و استقرار نهایی می‌سازم؛ از فروشگاه‌های مدرن و پلتفرم‌های املاک تا رابط‌های دیفای.',
-    aboutBullet1: 'معماری رابط کاربری دسترس‌پذیر با پشتیبانی دقیق از فارسی RTL و تم روشن/تاریک استاندارد.',
-    aboutBullet2: 'اجرای پرسرعت روی سایت‌های استاتیک، Edge Functions و سرویس‌های فول‌استک.',
-    aboutBullet3: 'کدنویسی تمیز، قابل نگهداری و بهینه برای تجربه روان در موبایل و دسکتاپ.',
+      'محصولات دیجیتال را از ایده و هویت بصری تا کدنویسی و انتشار نهایی می‌سازم؛ از فروشگاه‌های مدرن و پلتفرم‌های املاک تا رابط‌های مالی و وب۳.',
+    aboutBullet1: 'رابط کاربری تمیز و دقیق با تم روشن و تاریک و پشتیبانی کامل از فارسی و انگلیسی.',
+    aboutBullet2: 'سرعت بارگذاری بالا در موبایل و دسکتاپ با بهینه‌سازی تصاویر و کدها.',
+    aboutBullet3: 'کدنویسی خوانا، استاندارد و آماده نگهداری در مقیاس واقعی.',
     contactTitle: 'ارتباط با من',
     dialogHighlights: 'ویژگی‌های کلیدی',
     dialogTech: 'تکنولوژی‌ها',
@@ -271,66 +277,107 @@ function buildProjectArtwork(project) {
 
   switch (project.id) {
     case 'rostara': {
-      svg.appendChild(createSvgElement('circle', { cx: 320, cy: 140, r: 78, fill: 'none', stroke: project.accent, 'stroke-width': '2.5', 'stroke-opacity': '0.7' }));
-      svg.appendChild(createSvgElement('path', { d: 'M320 198 C320 135 375 95 402 88 C395 142 355 182 320 198 Z', fill: project.accent, 'fill-opacity': '0.28', stroke: project.accent, 'stroke-width': '2' }));
-      svg.appendChild(createSvgElement('path', { d: 'M320 198 C320 142 268 106 242 98 C249 148 286 184 320 198 Z', fill: project.accent, 'fill-opacity': '0.18', stroke: project.accent, 'stroke-width': '2' }));
+      // Botanical storefront mockup: hero panel + 3 organic product tiles + leaf motif
+      svg.appendChild(createSvgElement('rect', { x: 48, y: 34, width: 544, height: 212, rx: '16', fill: project.accent, 'fill-opacity': '0.09', stroke: project.accent, 'stroke-opacity': '0.35', 'stroke-width': '1.5' }));
+      svg.appendChild(createSvgElement('rect', { x: 74, y: 58, width: 170, height: 14, rx: '7', fill: project.accent, 'fill-opacity': '0.65' }));
+      svg.appendChild(createSvgElement('rect', { x: 74, y: 84, width: 220, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.3' }));
+      svg.appendChild(createSvgElement('rect', { x: 74, y: 112, width: 104, height: 28, rx: '14', fill: project.accent, 'fill-opacity': '0.85' }));
+      for (let i = 0; i < 3; i += 1) {
+        svg.appendChild(createSvgElement('rect', { x: 74 + i * 112, y: 158, width: 98, height: 64, rx: '10', fill: project.accent, 'fill-opacity': '0.18', stroke: project.accent, 'stroke-opacity': '0.32' }));
+      }
+      svg.appendChild(createSvgElement('circle', { cx: 485, cy: 132, r: 62, fill: project.accent, 'fill-opacity': '0.12', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('path', { d: 'M485 174 C485 126 528 96 548 90 C542 132 512 162 485 174 Z', fill: project.accent, 'fill-opacity': '0.36', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('path', { d: 'M485 174 C485 130 444 102 424 96 C430 136 458 164 485 174 Z', fill: project.accent, 'fill-opacity': '0.22', stroke: project.accent, 'stroke-width': '2' }));
       break;
     }
     case 'payvand': {
-      svg.appendChild(createSvgElement('circle', { cx: 245, cy: 140, r: 52, fill: 'none', stroke: project.accent, 'stroke-width': '2.5' }));
-      svg.appendChild(createSvgElement('circle', { cx: 395, cy: 140, r: 52, fill: 'none', stroke: project.accent, 'stroke-width': '2.5' }));
-      svg.appendChild(createSvgElement('path', { d: 'M297 140 L343 140 M331 128 L345 140 L331 152', fill: 'none', stroke: project.accent, 'stroke-width': '3', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
-      svg.appendChild(createSvgElement('circle', { cx: 320, cy: 140, r: 88, fill: 'none', stroke: project.accent, 'stroke-dasharray': '6 6', 'stroke-opacity': '0.45' }));
+      // Multi-chain DEX swap widget wireframe
+      svg.appendChild(createSvgElement('rect', { x: 165, y: 34, width: 310, height: 212, rx: '18', fill: project.accent, 'fill-opacity': '0.09', stroke: project.accent, 'stroke-opacity': '0.4', 'stroke-width': '1.6' }));
+      svg.appendChild(createSvgElement('rect', { x: 187, y: 56, width: 266, height: 56, rx: '12', fill: project.accent, 'fill-opacity': '0.16', stroke: project.accent, 'stroke-opacity': '0.35' }));
+      svg.appendChild(createSvgElement('circle', { cx: 215, cy: 84, r: 14, fill: project.accent, 'fill-opacity': '0.7' }));
+      svg.appendChild(createSvgElement('rect', { x: 240, y: 76, width: 88, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.55' }));
+      svg.appendChild(createSvgElement('rect', { x: 374, y: 74, width: 60, height: 16, rx: '8', fill: project.accent, 'fill-opacity': '0.35' }));
+      svg.appendChild(createSvgElement('circle', { cx: 320, cy: 126, r: 16, fill: project.accent, 'fill-opacity': '0.88' }));
+      svg.appendChild(createSvgElement('path', { d: 'M320 119 v14 M314 127 l6 6 6-6', stroke: '#ffffff', 'stroke-width': '2.2', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+      svg.appendChild(createSvgElement('rect', { x: 187, y: 140, width: 266, height: 56, rx: '12', fill: project.accent, 'fill-opacity': '0.14', stroke: project.accent, 'stroke-opacity': '0.35' }));
+      svg.appendChild(createSvgElement('circle', { cx: 215, cy: 168, r: 14, fill: project.accent, 'fill-opacity': '0.45' }));
+      svg.appendChild(createSvgElement('rect', { x: 240, y: 160, width: 102, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.45' }));
+      svg.appendChild(createSvgElement('rect', { x: 187, y: 208, width: 266, height: 24, rx: '12', fill: project.accent, 'fill-opacity': '0.78' }));
       break;
     }
     case 'keepcoffee': {
-      svg.appendChild(createSvgElement('rect', { x: 255, y: 102, width: 130, height: 96, rx: '22', fill: project.accent, 'fill-opacity': '0.2', stroke: project.accent, 'stroke-width': '2.5' }));
-      svg.appendChild(createSvgElement('path', { d: 'M385 120 h20 a18 18 0 0 1 0 36 h-20', fill: 'none', stroke: project.accent, 'stroke-width': '2.5' }));
-      svg.appendChild(createSvgElement('path', { d: 'M292 86 c0 -14 14 -14 14 -28 M324 86 c0 -14 14 -14 14 -28 M356 86 c0 -14 14 -14 14 -28', fill: 'none', stroke: project.accent, 'stroke-width': '2.2', 'stroke-linecap': 'round' }));
+      // Specialty coffee storefront cards + cup emblem
+      svg.appendChild(createSvgElement('rect', { x: 60, y: 42, width: 320, height: 196, rx: '14', fill: project.accent, 'fill-opacity': '0.1', stroke: project.accent, 'stroke-opacity': '0.35' }));
+      for (let i = 0; i < 2; i += 1) {
+        svg.appendChild(createSvgElement('rect', { x: 82 + i * 144, y: 66, width: 130, height: 148, rx: '12', fill: project.accent, 'fill-opacity': '0.16', stroke: project.accent, 'stroke-opacity': '0.3' }));
+        svg.appendChild(createSvgElement('rect', { x: 96 + i * 144, y: 82, width: 102, height: 74, rx: '8', fill: project.accent, 'fill-opacity': '0.24' }));
+        svg.appendChild(createSvgElement('rect', { x: 96 + i * 144, y: 170, width: 78, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.6' }));
+        svg.appendChild(createSvgElement('rect', { x: 96 + i * 144, y: 190, width: 52, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.35' }));
+      }
+      svg.appendChild(createSvgElement('rect', { x: 425, y: 108, width: 112, height: 84, rx: '20', fill: project.accent, 'fill-opacity': '0.22', stroke: project.accent, 'stroke-width': '2.4' }));
+      svg.appendChild(createSvgElement('path', { d: 'M537 124 h18 a15 15 0 0 1 0 30 h-18', fill: 'none', stroke: project.accent, 'stroke-width': '2.4' }));
+      svg.appendChild(createSvgElement('path', { d: 'M456 94 c0 -12 12 -12 12 -24 M482 94 c0 -12 12 -12 12 -24 M508 94 c0 -12 12 -12 12 -24', fill: 'none', stroke: project.accent, 'stroke-width': '2.2', 'stroke-linecap': 'round' }));
       break;
     }
     case 'amlakbamland': {
-      svg.appendChild(createSvgElement('path', { d: 'M210 198 V126 L320 66 L430 126 V198 Z', fill: project.accent, 'fill-opacity': '0.16', stroke: project.accent, 'stroke-width': '2.5', 'stroke-linejoin': 'round' }));
-      svg.appendChild(createSvgElement('rect', { x: 294, y: 138, width: 52, height: 60, rx: '4', fill: project.accent, 'fill-opacity': '0.28', stroke: project.accent, 'stroke-width': '2' }));
-      svg.appendChild(createSvgElement('line', { x1: 180, y1: 198, x2: 460, y2: 198, stroke: project.accent, 'stroke-width': '2', 'stroke-opacity': '0.7' }));
+      // Real-estate listing gallery + editorial roofline
+      svg.appendChild(createSvgElement('path', { d: 'M125 212 V124 L235 58 L345 124 V212 Z', fill: project.accent, 'fill-opacity': '0.16', stroke: project.accent, 'stroke-width': '2.4', 'stroke-linejoin': 'round' }));
+      svg.appendChild(createSvgElement('rect', { x: 208, y: 146, width: 54, height: 66, rx: '4', fill: project.accent, 'fill-opacity': '0.32', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('rect', { x: 375, y: 54, width: 195, height: 72, rx: '12', fill: project.accent, 'fill-opacity': '0.14', stroke: project.accent, 'stroke-opacity': '0.38' }));
+      svg.appendChild(createSvgElement('rect', { x: 393, y: 74, width: 96, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.65' }));
+      svg.appendChild(createSvgElement('rect', { x: 393, y: 94, width: 142, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.32' }));
+      svg.appendChild(createSvgElement('rect', { x: 375, y: 142, width: 195, height: 72, rx: '12', fill: project.accent, 'fill-opacity': '0.14', stroke: project.accent, 'stroke-opacity': '0.38' }));
+      svg.appendChild(createSvgElement('rect', { x: 393, y: 162, width: 112, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.65' }));
+      svg.appendChild(createSvgElement('rect', { x: 393, y: 182, width: 132, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.32' }));
       break;
     }
     case 'ziguratgroup': {
-      svg.appendChild(createSvgElement('rect', { x: 190, y: 184, width: 260, height: 34, rx: '4', fill: project.accent, 'fill-opacity': '0.18', stroke: project.accent, 'stroke-width': '2' }));
-      svg.appendChild(createSvgElement('rect', { x: 225, y: 144, width: 190, height: 34, rx: '4', fill: project.accent, 'fill-opacity': '0.24', stroke: project.accent, 'stroke-width': '2' }));
-      svg.appendChild(createSvgElement('rect', { x: 260, y: 104, width: 120, height: 34, rx: '4', fill: project.accent, 'fill-opacity': '0.32', stroke: project.accent, 'stroke-width': '2' }));
-      svg.appendChild(createSvgElement('rect', { x: 295, y: 66, width: 50, height: 32, rx: '4', fill: project.accent, 'fill-opacity': '0.45', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('rect', { x: 140, y: 188, width: 360, height: 32, rx: '5', fill: project.accent, 'fill-opacity': '0.18', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('rect', { x: 185, y: 148, width: 270, height: 32, rx: '5', fill: project.accent, 'fill-opacity': '0.24', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('rect', { x: 230, y: 108, width: 180, height: 32, rx: '5', fill: project.accent, 'fill-opacity': '0.32', stroke: project.accent, 'stroke-width': '2' }));
+      svg.appendChild(createSvgElement('rect', { x: 275, y: 68, width: 90, height: 32, rx: '5', fill: project.accent, 'fill-opacity': '0.45', stroke: project.accent, 'stroke-width': '2' }));
       break;
     }
     case 'shahreterans': {
+      svg.appendChild(createSvgElement('rect', { x: 86, y: 46, width: 468, height: 188, rx: '16', fill: project.accent, 'fill-opacity': '0.09', stroke: project.accent, 'stroke-opacity': '0.35' }));
       svg.appendChild(createSvgElement('circle', { cx: 268, cy: 140, r: 54, fill: project.accent, 'fill-opacity': '0.14', stroke: project.accent, 'stroke-width': '2.4' }));
       svg.appendChild(createSvgElement('circle', { cx: 372, cy: 140, r: 54, fill: project.accent, 'fill-opacity': '0.14', stroke: project.accent, 'stroke-width': '2.4' }));
-      svg.appendChild(createSvgElement('path', { d: 'M175 140 Q210 92 245 140 T315 140 T385 140 T455 140', fill: 'none', stroke: project.accent, 'stroke-width': '2.8', 'stroke-linecap': 'round' }));
+      svg.appendChild(createSvgElement('path', { d: 'M140 140 Q180 88 220 140 T300 140 T380 140 T460 140 T500 140', fill: 'none', stroke: project.accent, 'stroke-width': '3', 'stroke-linecap': 'round' }));
       break;
     }
     case 'crypto-terminal': {
-      svg.appendChild(createSvgElement('polyline', { points: '130,200 215,155 275,172 355,105 425,130 510,72', fill: 'none', stroke: project.accent, 'stroke-width': '3', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+      svg.appendChild(createSvgElement('rect', { x: 64, y: 36, width: 512, height: 208, rx: '14', fill: project.accent, 'fill-opacity': '0.08', stroke: project.accent, 'stroke-opacity': '0.32' }));
+      svg.appendChild(createSvgElement('rect', { x: 86, y: 54, width: 92, height: 14, rx: '7', fill: project.accent, 'fill-opacity': '0.55' }));
+      svg.appendChild(createSvgElement('rect', { x: 190, y: 54, width: 64, height: 14, rx: '7', fill: project.accent, 'fill-opacity': '0.28' }));
+      svg.appendChild(createSvgElement('polyline', { points: '96,198 185,152 252,170 338,104 416,132 528,74', fill: 'none', stroke: project.accent, 'stroke-width': '3.2', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
       const bars = [
-        [180, 175, 32],
-        [240, 150, 56],
-        [300, 132, 74],
-        [360, 118, 88],
-        [420, 145, 61],
-        [480, 92, 114]
+        [150, 178, 42],
+        [218, 152, 68],
+        [286, 134, 86],
+        [354, 120, 100],
+        [422, 148, 72],
+        [490, 98, 122]
       ];
       for (const [bx, by, bh] of bars) {
-        svg.appendChild(createSvgElement('rect', { x: bx, y: by, width: 16, height: bh, rx: 3, fill: project.accent, 'fill-opacity': '0.25' }));
+        svg.appendChild(createSvgElement('rect', { x: bx, y: by, width: 18, height: bh, rx: 4, fill: project.accent, 'fill-opacity': '0.26' }));
       }
       break;
     }
     case 'x-smart-cleaner': {
-      svg.appendChild(createSvgElement('path', { d: 'M320 58 L398 92 V146 C398 192 365 224 320 238 C275 224 242 192 242 146 V92 Z', fill: project.accent, 'fill-opacity': '0.2', stroke: project.accent, 'stroke-width': '2.5' }));
-      svg.appendChild(createSvgElement('polyline', { points: '286,144 310,168 358,120', fill: 'none', stroke: project.accent, 'stroke-width': '3.5', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+      svg.appendChild(createSvgElement('rect', { x: 86, y: 42, width: 468, height: 196, rx: '16', fill: project.accent, 'fill-opacity': '0.08', stroke: project.accent, 'stroke-opacity': '0.32' }));
+      svg.appendChild(createSvgElement('path', { d: 'M186 74 L244 98 V138 C244 174 218 198 186 210 C154 198 128 174 128 138 V98 Z', fill: project.accent, 'fill-opacity': '0.22', stroke: project.accent, 'stroke-width': '2.4' }));
+      svg.appendChild(createSvgElement('polyline', { points: '160,140 178,158 214,122', fill: 'none', stroke: project.accent, 'stroke-width': '3.2', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+      svg.appendChild(createSvgElement('rect', { x: 282, y: 86, width: 224, height: 16, rx: '8', fill: project.accent, 'fill-opacity': '0.22' }));
+      svg.appendChild(createSvgElement('rect', { x: 282, y: 86, width: 146, height: 16, rx: '8', fill: project.accent, 'fill-opacity': '0.78' }));
+      svg.appendChild(createSvgElement('rect', { x: 282, y: 124, width: 188, height: 12, rx: '6', fill: project.accent, 'fill-opacity': '0.35' }));
+      svg.appendChild(createSvgElement('rect', { x: 282, y: 152, width: 154, height: 12, rx: '6', fill: project.accent, 'fill-opacity': '0.25' }));
+      svg.appendChild(createSvgElement('rect', { x: 282, y: 180, width: 112, height: 22, rx: '11', fill: project.accent, 'fill-opacity': '0.45' }));
       break;
     }
     case 'entheogenous': {
-      for (let i = 0; i < 5; i += 1) {
-        const size = 34 + i * 24;
+      svg.appendChild(createSvgElement('rect', { x: 60, y: 26, width: 520, height: 228, rx: '14', fill: '#050507', stroke: project.accent, 'stroke-opacity': '0.35' }));
+      for (let i = 0; i < 6; i += 1) {
+        const size = 28 + i * 21;
         svg.appendChild(
           createSvgElement('rect', {
             x: 320 - size,
@@ -341,7 +388,7 @@ function buildProjectArtwork(project) {
             fill: 'none',
             stroke: project.accent,
             'stroke-width': '1.75',
-            'stroke-opacity': String(0.9 - i * 0.14),
+            'stroke-opacity': String(0.92 - i * 0.12),
             transform: `rotate(${i * 15} 320 140)`
           })
         );
@@ -349,17 +396,22 @@ function buildProjectArtwork(project) {
       break;
     }
     case 'mersad-electric-tape': {
-      svg.appendChild(createSvgElement('circle', { cx: 320, cy: 140, r: 76, fill: 'none', stroke: project.accent, 'stroke-width': '3' }));
-      svg.appendChild(createSvgElement('circle', { cx: 320, cy: 140, r: 34, fill: 'none', stroke: project.accent, 'stroke-width': '2', 'stroke-dasharray': '5 4' }));
-      svg.appendChild(createSvgElement('polygon', { points: '328,84 294,146 322,146 312,196 348,132 320,132', fill: project.accent, 'fill-opacity': '0.85' }));
+      svg.appendChild(createSvgElement('circle', { cx: 230, cy: 140, r: 74, fill: project.accent, 'fill-opacity': '0.12', stroke: project.accent, 'stroke-width': '3' }));
+      svg.appendChild(createSvgElement('circle', { cx: 230, cy: 140, r: 32, fill: 'none', stroke: project.accent, 'stroke-width': '2', 'stroke-dasharray': '5 4' }));
+      svg.appendChild(createSvgElement('polygon', { points: '238,84 204,146 232,146 222,196 258,132 230,132', fill: project.accent, 'fill-opacity': '0.9' }));
+      svg.appendChild(createSvgElement('rect', { x: 344, y: 78, width: 196, height: 20, rx: '6', fill: project.accent, 'fill-opacity': '0.55' }));
+      svg.appendChild(createSvgElement('rect', { x: 344, y: 116, width: 164, height: 14, rx: '5', fill: project.accent, 'fill-opacity': '0.28' }));
+      svg.appendChild(createSvgElement('rect', { x: 344, y: 144, width: 178, height: 14, rx: '5', fill: project.accent, 'fill-opacity': '0.28' }));
+      svg.appendChild(createSvgElement('rect', { x: 344, y: 176, width: 112, height: 24, rx: '12', fill: project.accent, 'fill-opacity': '0.78' }));
       break;
     }
     default: {
-      svg.appendChild(createSvgElement('rect', { x: 205, y: 74, width: 230, height: 132, rx: '14', fill: project.accent, 'fill-opacity': '0.16', stroke: project.accent, 'stroke-width': '2.2' }));
-      svg.appendChild(createSvgElement('circle', { cx: 255, cy: 122, r: 16, fill: project.accent, 'fill-opacity': '0.55' }));
-      svg.appendChild(createSvgElement('rect', { x: 288, y: 112, width: 112, height: 10, rx: '5', fill: project.accent, 'fill-opacity': '0.65' }));
-      svg.appendChild(createSvgElement('rect', { x: 288, y: 132, width: 78, height: 8, rx: '4', fill: project.accent, 'fill-opacity': '0.38' }));
-      svg.appendChild(createSvgElement('rect', { x: 239, y: 164, width: 162, height: 18, rx: '9', fill: project.accent, 'fill-opacity': '0.32' }));
+      // Telegram Mini App live rates frame
+      svg.appendChild(createSvgElement('rect', { x: 196, y: 32, width: 248, height: 216, rx: '22', fill: project.accent, 'fill-opacity': '0.12', stroke: project.accent, 'stroke-width': '2.2' }));
+      svg.appendChild(createSvgElement('rect', { x: 222, y: 58, width: 196, height: 34, rx: '10', fill: project.accent, 'fill-opacity': '0.26' }));
+      svg.appendChild(createSvgElement('rect', { x: 222, y: 106, width: 196, height: 34, rx: '10', fill: project.accent, 'fill-opacity': '0.2' }));
+      svg.appendChild(createSvgElement('rect', { x: 222, y: 154, width: 196, height: 34, rx: '10', fill: project.accent, 'fill-opacity': '0.16' }));
+      svg.appendChild(createSvgElement('rect', { x: 274, y: 204, width: 92, height: 20, rx: '10', fill: project.accent, 'fill-opacity': '0.75' }));
     }
   }
 
@@ -450,11 +502,25 @@ function renderProjects() {
     category.textContent = copy.categoryLabel;
     metaRow.appendChild(category);
 
+    const badges = document.createElement('div');
+    badges.className = 'card-badges';
+
+    if (isFeatured) {
+      const featuredBadge = document.createElement('span');
+      featuredBadge.className = 'featured-badge';
+      featuredBadge.textContent = t.featuredBadge;
+      badges.appendChild(featuredBadge);
+    }
+
     if (project.liveUrl) {
       const liveIndicator = document.createElement('span');
       liveIndicator.className = 'live-indicator';
       liveIndicator.textContent = t.liveBadge;
-      metaRow.appendChild(liveIndicator);
+      badges.appendChild(liveIndicator);
+    }
+
+    if (badges.childElementCount > 0) {
+      metaRow.appendChild(badges);
     }
 
     const title = document.createElement('h3');

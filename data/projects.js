@@ -11,25 +11,25 @@ export const PROJECTS = [
     en: {
       title: 'Rostara',
       categoryLabel: 'Web App · E-Commerce',
-      tagline: 'Organic lifestyle, microgreens & urban farming platform',
+      tagline: 'Organic living, microgreens & urban farming storefront',
       summary:
-        'Bilingual wellness and organic living platform for microgreens, medicinal mushrooms, ferments, and urban home growing kits.',
+        'Bilingual wellness storefront featuring fresh microgreens, functional mushrooms, active ferments, and home growing kits.',
       highlights: [
-        'Botanical craft design system with warm cream light mode and velvet dark mode',
-        'Bilingual i18next architecture with React Contexts for cart, auth, and theme',
-        'Supabase authentication and database persistence paired with Framer Motion transitions'
+        'Botanical design system with warm ivory light mode and velvet dark mode',
+        'Full EN/FA i18next localization with dedicated cart, auth, and theme contexts',
+        'Supabase auth and database persistence paired with smooth Framer Motion UI'
       ]
     },
     fa: {
       title: 'رُستارا (Rostara)',
-      categoryLabel: 'وب‌اپ · فروشگاهی',
-      tagline: 'پلتفرم جامع سبک زندگی سالم، میکروگرین و کشاورزی شهری',
+      categoryLabel: 'وب‌اپ · فروشگاه سلامت',
+      tagline: 'پلتفرم تخصصی میکروگرین، غذای زنده و کشاورزی خانگی',
       summary:
-        'پلتفرم دوزبانه تغذیه سالم و غذای زنده شامل میکروگرین‌ها، قارچ‌های دارویی، تخمیری‌ها و کیت‌های پرورش خانگی.',
+        'فروشگاه دوزبانه تغذیه طبیعی و سبک زندگی سالم؛ شامل ریزسبزی‌های تازه، قارچ‌های دارویی، تخمیری‌ها و کیت‌های پرورش خانگی.',
       highlights: [
-        'دیزاین سیستم الهام‌گرفته از برندهای ارگانیک با تم روشن کرم و حالت شب مخملی',
-        'معماری دوزبانه با i18next و مدیریت سبد خرید، احراز هویت و تم با React Context',
-        'اتصال به دیتابیس و احراز هویت Supabase همراه با انیمیشن‌های Framer Motion'
+        'طراحی الهام‌گرفته از برندهای ارگانیک با تم روشن کرم و حالت شب مخملی',
+        'پشتیبانی کامل از فارسی و انگلیسی با مدیریت سبد خرید، حساب کاربری و تم',
+        'اتصال به دیتابیس و احراز هویت Supabase همراه با انیمیشن‌های روان Framer Motion'
       ]
     }
   },
@@ -44,26 +44,26 @@ export const PROJECTS = [
     stack: ['React 19', 'Vite 6', 'Tailwind CSS', 'Cloudflare Pages', 'Cloudflare Functions'],
     en: {
       title: 'PayVand Protocol',
-      categoryLabel: 'Web3 · Multi-Chain DEX',
-      tagline: 'Non-custodial cross-chain swap & privacy token interface',
+      categoryLabel: 'Web3 · Cross-Chain DEX',
+      tagline: 'Non-custodial multi-chain swap & privacy token interface',
       summary:
-        'Non-custodial multi-chain DEX interface spanning 15 DeFi networks including TON, Solana, Ethereum/EVM, Zcash Shielded, and TRON.',
+        'Non-custodial swap interface spanning 15 DeFi ecosystems including TON, Solana, EVM chains, Zcash Shielded, and TRON.',
       highlights: [
-        'Non-custodial wallet signing directly against STON.fi, DeDust, Jupiter, and Uniswap v3 pools',
-        'Edge API proxying via Cloudflare Functions to resolve CORS and regional access issues',
-        'Includes an Anti-Taint Shield guide, Telegram Stars desk, and live on-chain order tracker'
+        'Direct wallet signing against STON.fi, DeDust, Jupiter, and Uniswap v3 liquidity',
+        'Edge API proxy layer on Cloudflare Functions for fast, CORS-free routing',
+        'Built-in Anti-Taint guide, Telegram Stars desk, and live order tracking'
       ]
     },
     fa: {
       title: 'پروتکل پی‌وند (PayVand)',
-      categoryLabel: 'وب۳ · صرافی غیرمتمرکز',
-      tagline: 'پروتکل مبادله غیرحضانتی چندزنجیره‌ای و توکن‌های محرمانه',
+      categoryLabel: 'وب۳ · صرافی غیرحضانتی',
+      tagline: 'سواپ چندزنجیره‌ای غیرحضانتی و مبادله توکن‌های محرمانه',
       summary:
-        'رابط سواپ غیرحضانتی با پوشش ۱۵ شبکه دیفای از جمله TON، سولانا، اتریوم/EVM، زی‌کش محرمانه و ترون.',
+        'رابط غیرحضانتی تبادل رمزارز روی ۱۵ شبکه دیفای از جمله TON، سولانا، اتریوم/EVM، زی‌کش محرمانه و ترون بدون نگهداری دارایی.',
       highlights: [
-        'امضای مستقیم تراکنش توسط کیف‌پول کاربر روی استخرهای STON.fi، Jupiter و Uniswap v3',
-        'معماری ابری روی Cloudflare Pages و Functions برای پروکسی امن APIها',
-        'دارای سپر ضد فریز (Anti-Taint)، میز استارز تلگرام و رهگیری لحظه‌ای سفارشات'
+        'امضای مستقیم تراکنش با کیف‌پول شخصی روی استخرهای STON.fi، Jupiter و Uniswap v3',
+        'پروکسی امن APIها روی Cloudflare Functions برای دسترسی سریع و پایدار',
+        'همراه با راهنمای ضد فریز (Anti-Taint)، میز استارز تلگرام و رهگیری آن‌چین سفارش'
       ]
     }
   },
@@ -78,26 +78,26 @@ export const PROJECTS = [
     stack: ['React 19', 'Vite 8', 'React Router 7', 'React Helmet', 'JSON-LD', 'WebP'],
     en: {
       title: 'Keep Coffee',
-      categoryLabel: 'Web App · Storefront',
-      tagline: 'Multi-page specialty coffee storefront with route splitting',
+      categoryLabel: 'Web App · Specialty Store',
+      tagline: 'Fast multi-page Persian/RTL specialty coffee storefront',
       summary:
-        'Multi-page Persian/RTL specialty coffee storefront with adaptive theming, route-level code splitting, and structured SEO.',
+        'Multi-page coffee shop featuring route-level code splitting, adaptive light/dark themes, and instant WhatsApp/Telegram checkout.',
       highlights: [
-        'Route-level code splitting across shop, product details, blog, club, wholesale, and cart pages',
-        'Zero external icon library overhead with custom inline SVGs and self-hosted WebP assets',
-        'Structured JSON-LD schema and dynamic SEO meta tags via react-helmet-async'
+        'Route-split pages for storefront, product detail, blog, club, and wholesale',
+        'Self-hosted WebP imagery and bespoke inline SVG icons with zero icon bloat',
+        'SEO metadata and Schema.org JSON-LD powered by react-helmet-async'
       ]
     },
     fa: {
       title: 'کیپ کافی (Keep Coffee)',
-      categoryLabel: 'وب‌اپ · فروشگاه آنلاین',
-      tagline: 'فروشگاه چندصفحه‌ای قهوه تخصصی با سرعت بالا و سئوی ساختاری',
+      categoryLabel: 'وب‌اپ · فروشگاه تخصصی قهوه',
+      tagline: 'فروشگاه آنلاین چندصفحه‌ای قهوه تخصصی با سرعت بارگذاری بالا',
       summary:
-        'فروشگاه چندصفحه‌ای قهوه تخصصی با تم روشن و تاریک، بارگذاری تفکیک‌شده مسیرها و تسویه از طریق واتس‌اپ و تلگرام.',
+        'فروشگاه تخصصی قهوه با تم روشن و تاریک، بارگذاری تفکیک‌شده مسیرها و ثبت سریع سفارش از طریق واتس‌اپ و تلگرام.',
       highlights: [
-        'بارگذاری کد صفحه‌ها به‌صورت Route-level Code Splitting در تمام مسیرهای فروشگاه و بلاگ',
-        'آیکون‌های SVG بومی بدون وابستگی اضافه و تصاویر بهینه‌شده WebP',
-        'پشتیبانی کامل از متا تگ‌های سئو و داده‌های ساختاریافته JSON-LD'
+        'تفکیک هوشمند کد در صفحات فروشگاه، محصول، وبلاگ، باشگاه مشتریان و عمده‌فروشی',
+        'تصاویر بهینه‌شده WebP و آیکون‌های اختصاصی SVG بدون کتابخانه‌های سنگین اضافه',
+        'پیکربندی کامل سئوی فنی و داده‌های ساختاریافته JSON-LD برای موتورهای جستجو'
       ]
     }
   },
@@ -113,25 +113,25 @@ export const PROJECTS = [
     en: {
       title: 'Bamland Real Estate',
       categoryLabel: 'Web Platform · Real Estate',
-      tagline: 'Editorial real-estate advisory & property management platform',
+      tagline: 'Real-estate advisory catalog, admin panel & brand studio',
       summary:
-        'Full-stack real-estate platform combining a refined editorial catalog with a PHP/MySQL admin panel and brand studio.',
+        'Full-stack real-estate platform combining an editorial property showcase with a PHP/MySQL listing dashboard.',
       highlights: [
-        'Built with React 19, TypeScript, React Router 7, and Tailwind CSS v4',
-        'Dedicated PHP + MySQL backend with an admin dashboard for listings and media',
-        'Includes a development-only /studio configurator for rapid white-label brand launches'
+        'Typed React 19 + TypeScript + React Router 7 frontend styled with Tailwind v4',
+        'Lightweight PHP & MySQL backend with /admin listing and media management',
+        'Dev-mode /studio builder for rapid white-label brand and color customization'
       ]
     },
     fa: {
       title: 'املاک باملند (Bamland)',
-      categoryLabel: 'پلتفرم وب · املاک و سرمایه‌گذاری',
-      tagline: 'پلتفرم تخصصی مشاوره املاک همراه با پنل مدیریت و استودیو برند',
+      categoryLabel: 'پلتفرم وب · مشاوره املاک',
+      tagline: 'وب‌سایت تخصصی املاک با پنل مدیریت آگهی و استودیو برندینگ',
       summary:
-        'وب‌سایت و پلتفرم فول‌استک مشاوره املاک با کاتالوگ اختصاصی، پنل ادمین مدیریت آگهی‌ها و بک‌اند PHP و MySQL.',
+        'پلتفرم فول‌استک معرفی و مشاوره املاک همراه با پنل ادمین اختصاصی ثبت آگهی و بک‌اند سبک PHP و MySQL.',
       highlights: [
-        'توسعه‌یافته با React 19، TypeScript، React Router 7 و Tailwind CSS v4',
-        'بک‌اند سبک PHP + MySQL با پنل ادمین اختصاصی برای ثبت آگهی و تصاویر',
-        'دارای مسیر توسعه /studio برای شخصی‌سازی سریع برند، رنگ و چیدمان اختصاصی'
+        'فرانت‌اند مدرن با React 19، TypeScript، React Router 7 و Tailwind CSS v4',
+        'بک‌اند PHP + MySQL و پنل مدیریت اختصاصی برای ثبت آگهی و تصاویر',
+        'مجهز به ابزار /studio در محیط توسعه برای شخصی‌سازی سریع برند و رنگ‌بندی'
       ]
     }
   },
@@ -146,26 +146,26 @@ export const PROJECTS = [
     stack: ['HTML5', 'Modern CSS', 'Vanilla JS', 'RTL Dark UI', 'Schema.org JSON-LD'],
     en: {
       title: 'Zigurat Group',
-      categoryLabel: 'Web Platform · Architecture & Villas',
-      tagline: 'Villa architecture, development & infrastructure showcase',
+      categoryLabel: 'Web Platform · Architecture',
+      tagline: 'Villa architecture, renovation & infrastructure showcase',
       summary:
-        'Editorial dark-themed web platform for villa consulting, construction, renovation, and infrastructure in Kordan & Soheiliye.',
+        'Dark-themed architectural platform for modern and neoclassical villa consulting, construction, and engineering in Kordan.',
       highlights: [
-        'Editorial dark architectural aesthetic tuned for high-value villa & land showcases',
-        'Comprehensive Schema.org LocalBusiness, Services, and FAQPage structured data',
-        'Mobile-first viewport optimization with Open Graph and rich preview metadata'
+        'Luxury dark architectural aesthetic crafted for high-value villa projects',
+        'Rich Schema.org LocalBusiness, Services, and FAQPage structured markup',
+        'Fast static delivery with mobile-first layout and Open Graph previews'
       ]
     },
     fa: {
       title: 'گروه زیگورات (Zigurat Group)',
       categoryLabel: 'وب‌سایت · معماری و باغ‌ویلا',
-      tagline: 'مرجع تخصصی معماری، توسعه، بازسازی و زیرساخت باغ‌ویلا',
+      tagline: 'مرجع تخصصی طراحی، ساخت، بازسازی و زیرساخت باغ‌ویلا',
       summary:
-        'وب‌سایت معماری با تم تیره برای مشاوره خرید و فروش، مشارکت در ساخت، بازسازی و زیرساخت باغ‌ویلا در زعفرانیه و سهیلیه.',
+        'وب‌سایت معماری با تم تیره برای مشاوره خرید و فروش، مشارکت در ساخت و اجرای ویلاهای مدرن و نئوکلاسیک در زعفرانیه و سهیلیه.',
       highlights: [
-        'طراحی تیره و لوکس متناسب با هویت معماری، ویلاسازی و پروژه‌های خاص',
-        'پیاده‌سازی داده‌های ساختاریافته کامل Schema.org (LocalBusiness، خدمات و FAQ)',
-        'بهینه‌سازی کامل نمایش موبایل و متا تگ‌های Open Graph برای سئو'
+        'هویت بصری تیره و مینیمال متناسب با پروژه‌های لوکس معماری و ویلاسازی',
+        'ساختار سئوی پیشرفته با اسکیمای LocalBusiness، خدمات و پرسش‌های متداول',
+        'سرعت بارگذاری بالا و چیدمان کاملاً واکنش‌گرا در موبایل و دسکتاپ'
       ]
     }
   },
@@ -180,26 +180,26 @@ export const PROJECTS = [
     stack: ['PHP', 'HTML5', 'CSS3', 'WebP Optimization', 'Store JSON-LD'],
     en: {
       title: 'ShahreTrans',
-      categoryLabel: 'Web Store · Power Protection',
-      tagline: 'Specialized stabilizer & voltage transformer store',
+      categoryLabel: 'Web Store · Power Hardware',
+      tagline: 'Voltage stabilizer catalog & online proforma store',
       summary:
-        'Commercial storefront and technical catalog for residential and industrial voltage stabilizers with online proforma invoices.',
+        'Technical e-commerce catalog for residential and industrial voltage stabilizers featuring brand comparison and proforma invoices.',
       highlights: [
-        'High-speed WebP product gallery with fetchpriority preloading for core hero visuals',
-        'Multi-branch Store JSON-LD structured data and SEO-focused product architecture',
-        'Online proforma invoice flow and technical consultation routing for industrial buyers'
+        'Preloaded WebP hero visuals engineered for fast Largest Contentful Paint',
+        'Multi-branch Store JSON-LD schema tuned for local and national search',
+        'Instant online proforma invoice flow and power-sizing consultation'
       ]
     },
     fa: {
       title: 'شهر ترانس (ShahreTrans)',
       categoryLabel: 'فروشگاه · تجهیزات حفاظت برق',
-      tagline: 'فروشگاه تخصصی استابلایزر و ترانس برق با صدور پیش‌فاکتور آنلاین',
+      tagline: 'مرکز تخصصی فروش استابلایزر و ترانس برق با پیش‌فاکتور آنلاین',
       summary:
-        'پلتفرم فروش و مشاوره تخصصی استابلایزرهای خانگی، باغ‌ویلا و صنعتی همراه با مقایسه برندها و صدور پیش‌فاکتور آنلاین.',
+        'فروشگاه و کاتالوگ فنی استابلایزرهای خانگی، ویلایی و صنعتی با امکان مقایسه برندها و صدور آنلاین پیش‌فاکتور.',
       highlights: [
-        'بارگذاری سریع تصاویر WebP همراه با اولویت‌دهی preload برای المان‌های اصلی',
-        'اسکیما سئوی پیشرفته Store JSON-LD با پشتیبانی از شعب مختلف و اطلاعات تماس',
-        'جریان صدور پیش‌فاکتور آنلاین و مشاوره تخصصی انتخاب توان برای خریداران'
+        'بهینه‌سازی تصاویر WebP و پیش‌بارگذاری المان‌های اصلی برای سرعت بالا',
+        'پیاده‌سازی اسکیمای فروشگاهی چندشعبه‌ای Store JSON-LD برای سئوی محلی',
+        'فرایند سریع صدور پیش‌فاکتور آنلاین و مشاوره انتخاب توان مناسب'
       ]
     }
   },
@@ -214,26 +214,26 @@ export const PROJECTS = [
     stack: ['TypeScript', 'React 19', 'Vite 8', 'Tailwind CSS v4', 'Lightweight Charts', 'Zustand'],
     en: {
       title: 'Crypto Terminal',
-      categoryLabel: 'Full-Stack · Analytics',
-      tagline: 'Interactive market charting & TypeScript crypto dashboard',
+      categoryLabel: 'Full-Stack · Market Analytics',
+      tagline: 'Real-time crypto charting & TypeScript dashboard',
       summary:
-        'Full-stack cryptocurrency analytics terminal pairing TradingView Lightweight Charts with Zustand state and a TypeScript backend.',
+        'Market analytics terminal pairing TradingView Lightweight Charts with Zustand state and a dedicated TypeScript backend.',
       highlights: [
-        'High-frequency financial charting powered by lightweight-charts v5',
-        'Predictable low-overhead client state managed with Zustand and Axios',
-        'Strict end-to-end TypeScript architecture across frontend and backend services'
+        'Smooth high-frequency financial charts powered by lightweight-charts v5',
+        'Lightweight reactive state management via Zustand and Axios',
+        'End-to-end TypeScript codebase across frontend UI and backend API'
       ]
     },
     fa: {
       title: 'کریپتو ترمینال (Crypto Terminal)',
-      categoryLabel: 'فول‌استک · داشبورد تحلیلی',
-      tagline: 'داشبورد تحلیلی بازار رمزارز با نمودارهای تعاملی و بک‌اند تایپ‌اسکریپت',
+      categoryLabel: 'فول‌استک · تحلیل بازار رمزارز',
+      tagline: 'داشبورد تحلیلی رمزارز با نمودارهای تعاملی و بک‌اند تایپ‌اسکریپت',
       summary:
-        'ترمینال تحلیل بازار رمزارز شامل فرانت‌اند React، نمودارهای Lightweight Charts و بک‌اند اختصاصی TypeScript.',
+        'ترمینال تحلیل بازار با ترکیب کتابخانه Lightweight Charts، مدیریت وضعیت Zustand و سرویس بک‌اند TypeScript.',
       highlights: [
-        'رسم نمودارهای مالی پرسرعت با کتابخانه Lightweight Charts v5',
-        'مدیریت استیت سبک و واکنش‌پذیر با Zustand و لایه ارتباطی Axios',
-        'ساختار کامل TypeScript در هر دو بخش فرانت‌اند و بک‌اند'
+        'رسم روان نمودارهای قیمتی و حجم بازار با کتابخانه Lightweight Charts v5',
+        'مدیریت سریع داده‌ها و وضعیت رابط کاربری با Zustand و Axios',
+        'معماری یکپارچه TypeScript در هر دو لایه فرانت‌اند و بک‌اند'
       ]
     }
   },
@@ -251,23 +251,23 @@ export const PROJECTS = [
       categoryLabel: 'Browser Extension · MV3',
       tagline: 'Zero-knowledge Chromium extension for X/Twitter cleanup',
       summary:
-        'Zero-knowledge Manifest V3 Chromium extension to inspect non-followers safely with daily quotas and Dry Run simulation.',
+        '100% local Manifest V3 Chromium extension for safe non-follower cleanup with daily quotas, ghost detection, and Dry Run mode.',
       highlights: [
-        'Runs entirely client-side via Background Service Worker with zero external tracking',
-        'Includes 24-hour safety quotas, Smart 429 cooldown shield, and Ghost/Egg account detector',
-        'Supports Dry Run CSV simulation, 1-click whitelist, and bilingual EN/FA interface'
+        'Executes locally in a Background Service Worker with zero external tracking',
+        '24-hour safety limits, Smart 429 cooldown shield, and Ghost/Egg detector',
+        'Dry Run CSV simulation, 1-click whitelist, and bilingual EN/FA UI'
       ]
     },
     fa: {
       title: 'پالایشگر هوشمند X (X Smart Cleaner)',
-      categoryLabel: 'اکستنشن مرورگر · MV3',
-      tagline: 'افزونه ۱۰۰٪ محلی کرومیوم برای شناسایی و آنفالوی ایمن در توییتر/X',
+      categoryLabel: 'اکستنشن کروم · MV3',
+      tagline: 'افزونه ۱۰۰٪ محلی برای شناسایی و آنفالوی ایمن در X / توییتر',
       summary:
-        'افزونه متن‌باز Manifest V3 برای پالایش ایمن فالوئینگ‌ها با سقف ۲۴ ساعته، وایت‌لیست ۱-کلیکه و شبیه‌سازی بدون ریسک.',
+        'اکستنشن متن‌باز Manifest V3 برای پالایش ایمن فالوئینگ‌ها با سقف ۲۴ ساعته، تشخیص اکانت‌های غیرفعال و حالت شبیه‌سازی.',
       highlights: [
-        'اجرای کاملاً محلی در پس‌زمینه (Service Worker) بدون ارسال هیچ داده به سرور خارجی',
-        'سقف ایمنی ۲۴ ساعته، سپر هوشمند لیمیت ۴۲۹ و تشخیص اکانت‌های بی‌عکس/مرده',
-        'حالت شبیه‌سازی (Dry Run) با خروجی CSV و رابط کاربری دوزبانه فارسی و انگلیسی'
+        'اجرای کاملاً محلی در پس‌زمینه مرورگر بدون ارسال هیچ داده‌ای به سرور خارجی',
+        'سقف ایمنی روزانه، توقف هوشمند هنگام لیمیت ۴۲۹ و تشخیص اکانت‌های بی‌عکس',
+        'شبیه‌سازی بدون ریسک با خروجی CSV، وایت‌لیست ۱-کلیکه و رابط دوزبانه'
       ]
     }
   },
@@ -285,23 +285,23 @@ export const PROJECTS = [
       categoryLabel: 'Creative · Editorial Gallery',
       tagline: 'Cinematic darkroom showcase for algorithmic fractal art',
       summary:
-        'Single-file editorial darkroom gallery displaying high-resolution mathematical fractal stills and motion loops on #000000.',
+        'Ultra-fast single-file darkroom gallery presenting high-resolution mathematical fractal stills and motion loops on pure #000.',
       highlights: [
-        'Pure black darkroom palette engineered for maximum luminous fractal contrast',
-        'Dedicated Photos and Motions showcases backed by WebP thumbnails',
-        'Zero-dependency HTML5, CSS Grid, and Vanilla JavaScript deployed on GitHub Pages'
+        'Pure black darkroom canvas engineered for maximum luminous color contrast',
+        'Dedicated Photos and Motions collections backed by WebP thumbnails',
+        'Zero-dependency HTML5, CSS Grid, and Vanilla JS hosted on GitHub Pages'
       ]
     },
     fa: {
       title: 'گالری هنر فرکتال Entheogenous',
       categoryLabel: 'خلاقانه · گالری نمایشگاهی',
-      tagline: 'گالری دارک‌روم مینیمال برای نمایش آثار هنری الگوریتمی و فرکتال',
+      tagline: 'گالری دارک‌روم برای نمایش آثار هنری الگوریتمی و فرکتال',
       summary:
-        'گالری دارک‌روم فوق‌سریع با پس‌زمینه مشکی مطلق برای نمایش تصاویر باکیفیت و لوپ‌های موشن فرکتال ریاضی.',
+        'گالری تک‌فایلی و فوق‌سریع با پس‌زمینه مشکی مطلق (#000) برای نمایش تصاویر باکیفیت و لوپ‌های موشن فرکتال.',
       highlights: [
-        'پالت رنگی دارک‌روم سینمایی (#000000) برای بیشترین کنتراست نوری آثار',
-        'دسته‌بندی آثار ثابت (Photos) و متحرک (Motions) با بندانگشتی‌های WebP',
-        'ساخته‌شده با HTML5، CSS Grid و جاوااسکریپت خالص بدون هیچ وابستگی اضافه'
+        'بوم تمام‌مشکی دارک‌روم برای بیشترین درخشش و کنتراست آثار گرافیکی',
+        'بخش‌های مجزا برای تصاویر ثابت (Photos) و موشن‌ها با پیش‌نمایش WebP',
+        'پیاده‌سازی خالص با HTML5، CSS Grid و جاوااسکریپت بدون هیچ وابستگی اضافه'
       ]
     }
   },
@@ -317,25 +317,25 @@ export const PROJECTS = [
     en: {
       title: 'Mersad Electric',
       categoryLabel: 'Landing · Industrial B2B',
-      tagline: 'Industrial B2B showcase for heat-resistant electrical tape',
+      tagline: 'B2B showcase for industrial heat-resistant electrical tape',
       summary:
-        'Responsive RTL manufacturing and wholesale landing page with technical specification tables and bulk order inquiry flows.',
+        'Responsive RTL manufacturing landing page featuring product specs, wholesale ordering, and a custom SVG brand emblem.',
       highlights: [
-        'High-contrast dark industrial palette paired with electric gold accents',
-        'Bespoke geometric SVG brand emblem and Vazirmatn Persian typography',
-        'Lightweight static delivery hosted directly on GitHub Pages'
+        'High-contrast dark industrial theme paired with electric gold accents',
+        'Custom vector SVG logo paired with clean Vazirmatn Persian typography',
+        'Lightweight static bundle deployed directly on GitHub Pages'
       ]
     },
     fa: {
       title: 'مرصاد الکتریک (Mersad Electric)',
       categoryLabel: 'لندینگ · صنعتی و B2B',
-      tagline: 'وب‌سایت معرفی کارخانه و پخش عمده چسب برق نسوز و صنعتی',
+      tagline: 'معرفی خط تولید و فروش عمده چسب برق نسوز و صنعتی',
       summary:
-        'صفحه معرفی واکنش‌گرا برای کارخانه و پخش عمده چسب برق صنعتی همراه با جدول مشخصات فنی و ثبت سفارش عمده.',
+        'صفحه معرفی واکنش‌گرا برای کارخانه چسب برق صنعتی؛ شامل کاتالوگ محصولات، جدول مشخصات فنی و ثبت سفارش عمده.',
       highlights: [
-        'هویت بصری صنعتی با پس‌زمینه تیره و رنگ تاکیدی زرد الکتریک',
-        'لوگوی وکتور اختصاصی SVG و تایپوگرافی خوانای وزیرمتن',
-        'صفحه استاتیک سبک و سریع میزبانی‌شده روی GitHub Pages'
+        'هویت بصری صنعتی با تم تیره و رنگ تاکیدی زرد الکتریک پرکنتراست',
+        'لوگوی وکتور اختصاصی SVG همراه با تایپوگرافی استاندارد وزیرمتن',
+        'ساختار سبک استاتیک با بارگذاری آنی روی GitHub Pages'
       ]
     }
   },
@@ -351,25 +351,25 @@ export const PROJECTS = [
     en: {
       title: 'Nerkh Rooz',
       categoryLabel: 'Bot · Telegram Mini App',
-      tagline: 'Live BTC/ETH, USDT & 18K gold tracker for Telegram',
+      tagline: 'Live BTC/ETH, USDT & 18K gold tracker inside Telegram',
       summary:
-        'Telegram Bot and static Mini App backed by FastAPI to track real-time BTC/ETH, USDT, and 18K gold market rates.',
+        'Telegram Bot and Mini App backed by FastAPI + Uvicorn to deliver live cryptocurrency and Iranian market rates.',
       highlights: [
-        'FastAPI + Uvicorn API upstream behind Nginx serving the Mini App UI',
-        'Tracks Bitcoin, Ethereum, Tether (Toman), and 18K gold prices in real time',
-        'Designed for resilient systemd service deployment on Ubuntu VPS'
+        'FastAPI + Uvicorn API upstream behind Nginx serving the Mini App frontend',
+        'Real-time tracking for Bitcoin, Ethereum, Tether (Toman), and 18K gold',
+        'Production-ready systemd deployment architecture for Ubuntu VPS'
       ]
     },
     fa: {
       title: 'نرخ روز (Nerkh Rooz)',
       categoryLabel: 'ربات · مینی‌اپ تلگرام',
-      tagline: 'ربات و مینی‌اپ تلگرام نمایش لحظه‌ای نرخ ارز، طلا و رمزارز',
+      tagline: 'نمایش لحظه‌ای قیمت ارز، طلا و رمزارز در ربات و مینی‌اپ تلگرام',
       summary:
-        'ربات تلگرام و مینی‌اپ استاتیک با بک‌اند FastAPI برای نمایش لحظه‌ای قیمت بیت‌کوین، اتریوم، تتر و طلای ۱۸ عیار.',
+        'ربات تلگرام و مینی‌اپ سبک با بک‌اند FastAPI برای پایش لحظه‌ای قیمت بیت‌کوین، اتریوم، تتر و طلای ۱۸ عیار.',
       highlights: [
-        'سرویس API با FastAPI و Uvicorn در کنار مینی‌اپ استاتیک پشت Nginx',
-        'پایش هم‌زمان قیمت رمزارزها (دلاری) و تتر و طلای ۱۸ عیار (تومانی)',
-        'پیکربندی آماده برای اجرا به‌صورت سرویس systemd روی سرور اوبونتو'
+        'سرویس API پرسرعت با FastAPI و Uvicorn در کنار مینی‌اپ استاتیک پشت Nginx',
+        'به‌روزرسانی هم‌زمان نرخ دلاری رمزارزها و نرخ تومانی تتر و طلای ۱۸ عیار',
+        'آماده اجرا و مدیریت پایدار به‌عنوان سرویس systemd روی سرور لینوکس'
       ]
     }
   }
