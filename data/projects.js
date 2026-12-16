@@ -2,6 +2,7 @@ export const PROJECTS = [
   {
     id: 'rostara',
     category: 'web',
+    previewImage: './assets/previews/rostara.webp',
     repoUrl: 'https://github.com/mjavadz/rostara',
     liveUrl: 'https://rostara.ir',
     liveLabel: 'rostara.ir',
@@ -36,6 +37,7 @@ export const PROJECTS = [
   {
     id: 'payvand',
     category: 'crypto',
+    previewImage: './assets/previews/payvand.webp',
     repoUrl: 'https://github.com/mjavadz/PayVand',
     liveUrl: 'https://javadnode.top',
     liveLabel: 'javadnode.top',
@@ -70,6 +72,7 @@ export const PROJECTS = [
   {
     id: 'keepcoffee',
     category: 'web',
+    previewImage: './assets/previews/keepcoffee.webp',
     repoUrl: 'https://github.com/mjavadz/keepcoffee',
     liveUrl: 'https://keepc.ir',
     liveLabel: 'keepc.ir',
@@ -104,6 +107,7 @@ export const PROJECTS = [
   {
     id: 'amlakbamland',
     category: 'web',
+    previewImage: './assets/previews/amlakbamland.webp',
     repoUrl: null,
     liveUrl: 'https://amlakbamland.ir',
     liveLabel: 'amlakbamland.ir',
@@ -138,6 +142,7 @@ export const PROJECTS = [
   {
     id: 'ziguratgroup',
     category: 'web',
+    previewImage: './assets/previews/ziguratgroup.webp',
     repoUrl: null,
     liveUrl: 'https://ziguratgroup.ir',
     liveLabel: 'ziguratgroup.ir',
@@ -172,6 +177,7 @@ export const PROJECTS = [
   {
     id: 'shahreterans',
     category: 'web',
+    previewImage: './assets/previews/shahreterans.webp',
     repoUrl: null,
     liveUrl: 'https://shahreterans.ir',
     liveLabel: 'shahreterans.ir',
@@ -206,6 +212,7 @@ export const PROJECTS = [
   {
     id: 'crypto-terminal',
     category: 'crypto',
+    previewImage: './assets/previews/crypto-terminal.webp',
     repoUrl: 'https://github.com/mjavadz/crypto-terminal',
     liveUrl: null,
     liveLabel: null,
@@ -240,6 +247,7 @@ export const PROJECTS = [
   {
     id: 'x-smart-cleaner',
     category: 'tools',
+    previewImage: './assets/previews/x-smart-cleaner.webp',
     repoUrl: 'https://github.com/mjavadz/x-smart-cleaner',
     liveUrl: null,
     liveLabel: null,
@@ -274,6 +282,7 @@ export const PROJECTS = [
   {
     id: 'entheogenous',
     category: 'creative',
+    previewImage: './assets/previews/entheogenous.webp',
     repoUrl: 'https://github.com/mjavadz/entheogenous',
     liveUrl: 'https://mjavadz.github.io/entheogenous/',
     liveLabel: 'GitHub Pages',
@@ -308,6 +317,7 @@ export const PROJECTS = [
   {
     id: 'mersad-electric-tape',
     category: 'web',
+    previewImage: './assets/previews/mersad-electric-tape.webp',
     repoUrl: 'https://github.com/mjavadz/mersad-electric-tape',
     liveUrl: 'https://mjavadz.github.io/mersad-electric-tape/',
     liveLabel: 'GitHub Pages',
@@ -342,6 +352,7 @@ export const PROJECTS = [
   {
     id: 'nerkh-rooz',
     category: 'tools',
+    previewImage: './assets/previews/nerkh-rooz.webp',
     repoUrl: 'https://github.com/mjavadz/nerkh-rooz',
     liveUrl: null,
     liveLabel: null,

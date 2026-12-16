@@ -71,7 +71,6 @@
           <li><a href="#projects" class="nav-link" data-i18n="navProjects">Work</a></li>
           <li><a href="#capabilities" class="nav-link" data-i18n="navStack">Expertise</a></li>
           <li><a href="#about" class="nav-link" data-i18n="navAbout">About</a></li>
-          <li><a href="#contact" class="nav-link" data-i18n="navContact">Connect</a></li>
         </ul>
       </nav>
 
@@ -180,10 +179,11 @@
               <span class="section-kicker radar-kicker" data-i18n="radarTitle">Core Toolchain</span>
               <span class="radar-badge" data-i18n="radarBadge">Production Stack</span>
             </div>
-            <ul class="radar-chips" role="list">
+            <ul class="radar-chips" role="list" dir="ltr">
               <li class="radar-chip">React 19</li>
               <li class="radar-chip">TypeScript</li>
               <li class="radar-chip">Tailwind v4</li>
+              <li class="radar-chip">Vite</li>
               <li class="radar-chip">Web3 / DEX</li>
               <li class="radar-chip">Cloudflare</li>
               <li class="radar-chip">Chrome MV3</li>
@@ -282,98 +282,100 @@
     </section>
 
     <section id="about" class="section" tabindex="-1">
-      <div class="container about-grid">
-        <div class="bento-card about-panel">
-          <span class="section-kicker" data-i18n="aboutKicker">Background</span>
-          <h2 class="section-title" data-i18n="aboutTitle">About Me</h2>
-          <p class="about-lead" data-i18n="aboutP1">
-            I take digital products from visual direction and interface design all the way to clean code and live deployment — from modern storefronts to Web3 protocols.
-          </p>
-          <ul class="about-pillars" role="list">
-            <li data-i18n="aboutBullet1">Accessible interfaces with adaptive light/dark themes and seamless bilingual RTL/LTR support.</li>
-            <li data-i18n="aboutBullet2">Fast, lightweight delivery tuned for real-world mobile and desktop performance.</li>
-            <li data-i18n="aboutBullet3">Maintainable architecture backed by modern web standards and reliable hosting.</li>
-          </ul>
-        </div>
+      <div class="container">
+        <div class="bento-card about-connect-card">
+          <div class="about-col">
+            <span class="section-kicker" data-i18n="aboutKicker">About &amp; Connect</span>
+            <h2 class="section-title" data-i18n="aboutTitle">About Me</h2>
+            <p class="about-lead" data-i18n="aboutP1">
+              I take digital products from visual direction and interface design all the way to clean code and live deployment — from modern storefronts to Web3 protocols.
+            </p>
+            <ul class="about-pillars" role="list">
+              <li data-i18n="aboutBullet1">Accessible interfaces with adaptive light/dark themes and seamless bilingual RTL/LTR support.</li>
+              <li data-i18n="aboutBullet2">Fast, lightweight delivery tuned for real-world mobile and desktop performance.</li>
+              <li data-i18n="aboutBullet3">Maintainable architecture backed by modern web standards and reliable hosting.</li>
+            </ul>
+          </div>
 
-        <div id="contact" class="bento-card contact-panel" tabindex="-1">
-          <h2 class="section-title" data-i18n="contactTitle">Connect</h2>
+          <div id="contact" class="connect-col">
+            <h3 class="connect-title" data-i18n="contactTitle">Connect</h3>
 
-          <div class="social-icon-grid" role="group" aria-label="Social links">
-            <a
-              class="social-icon-btn social-icon--github"
-              href="https://github.com/mjavadz"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub (@mjavadz)"
-              title="GitHub · @mjavadz"
-            >
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
-              </svg>
-            </a>
+            <div class="social-icon-grid" role="group" aria-label="Social links">
+              <a
+                class="social-icon-btn social-icon--github"
+                href="https://github.com/mjavadz"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub (@mjavadz)"
+                title="GitHub · @mjavadz"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+              </a>
 
-            <a
-              class="social-icon-btn social-icon--telegram"
-              href="https://t.me/waveformliving"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Telegram (@waveformliving)"
-              title="Telegram · @waveformliving"
-            >
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm4.93 6.84-1.66 7.82c-.12.56-.45.7-.92.43l-2.54-1.87-1.23 1.18c-.14.14-.25.25-.51.25l.18-2.59 4.71-4.26c.21-.18-.04-.28-.32-.1l-5.82 3.67-2.51-.78c-.55-.17-.56-.55.11-.81l9.81-3.78c.46-.17.86.11.7.84Z"/>
-              </svg>
-            </a>
+              <a
+                class="social-icon-btn social-icon--telegram"
+                href="https://t.me/waveformliving"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Telegram (@waveformliving)"
+                title="Telegram · @waveformliving"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm4.93 6.84-1.66 7.82c-.12.56-.45.7-.92.43l-2.54-1.87-1.23 1.18c-.14.14-.25.25-.51.25l.18-2.59 4.71-4.26c.21-.18-.04-.28-.32-.1l-5.82 3.67-2.51-.78c-.55-.17-.56-.55.11-.81l9.81-3.78c.46-.17.86.11.7.84Z"/>
+                </svg>
+              </a>
 
-            <a
-              class="social-icon-btn social-icon--whatsapp"
-              href="https://wa.me/waveformliving"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="WhatsApp (@waveformliving)"
-              title="WhatsApp · @waveformliving"
-            >
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12.04 2a9.9 9.9 0 0 0-8.54 14.92L2 22l5.24-1.38A9.92 9.92 0 1 0 12.04 2Zm5.78 14.04c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.08.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.3.14.47.12.64-.07.17-.2.74-.86.94-1.16.2-.29.4-.24.66-.15.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38Z"/>
-              </svg>
-            </a>
+              <a
+                class="social-icon-btn social-icon--whatsapp"
+                href="https://wa.me/waveformliving"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp (@waveformliving)"
+                title="WhatsApp · @waveformliving"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2a9.9 9.9 0 0 0-8.54 14.92L2 22l5.24-1.38A9.92 9.92 0 1 0 12.04 2Zm5.78 14.04c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.08.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.3.14.47.12.64-.07.17-.2.74-.86.94-1.16.2-.29.4-.24.66-.15.27.1 1.7.8 1.99.95.29.14.49.22.56.34.07.12.07.7-.17 1.38Z"/>
+                </svg>
+              </a>
 
-            <a
-              class="social-icon-btn social-icon--instagram"
-              href="https://instagram.com/waveformliving"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram (@waveformliving)"
-              title="Instagram · @waveformliving"
-            >
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <defs>
-                  <linearGradient id="ig-grad" x1="2" y1="22" x2="22" y2="2" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#f58529"/>
-                    <stop offset="45%" stop-color="#dd2a7b"/>
-                    <stop offset="75%" stop-color="#8134af"/>
-                    <stop offset="100%" stop-color="#515bd4"/>
-                  </linearGradient>
-                </defs>
-                <rect width="18.5" height="18.5" x="2.75" y="2.75" rx="5.25" stroke="url(#ig-grad)" stroke-width="2.2"/>
-                <circle cx="12" cy="12" r="4.1" stroke="url(#ig-grad)" stroke-width="2.2"/>
-                <circle cx="17.3" cy="6.7" r="1.35" fill="url(#ig-grad)"/>
-              </svg>
-            </a>
+              <a
+                class="social-icon-btn social-icon--instagram"
+                href="https://instagram.com/waveformliving"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram (@waveformliving)"
+                title="Instagram · @waveformliving"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="ig-grad" x1="2" y1="22" x2="22" y2="2" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#f58529"/>
+                      <stop offset="45%" stop-color="#dd2a7b"/>
+                      <stop offset="75%" stop-color="#8134af"/>
+                      <stop offset="100%" stop-color="#515bd4"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="18.5" height="18.5" x="2.75" y="2.75" rx="5.25" stroke="url(#ig-grad)" stroke-width="2.2"/>
+                  <circle cx="12" cy="12" r="4.1" stroke="url(#ig-grad)" stroke-width="2.2"/>
+                  <circle cx="17.3" cy="6.7" r="1.35" fill="url(#ig-grad)"/>
+                </svg>
+              </a>
 
-            <a
-              class="social-icon-btn social-icon--x"
-              href="https://x.com/waveformlivin"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="X (@waveformlivin)"
-              title="X · @waveformlivin"
-            >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-              </svg>
-            </a>
+              <a
+                class="social-icon-btn social-icon--x"
+                href="https://x.com/waveformlivin"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X (@waveformlivin)"
+                title="X · @waveformlivin"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -402,6 +404,9 @@
     </div>
 
     <div class="dialog-body">
+      <div class="dialog-preview-frame">
+        <img id="dialog-preview-img" class="dialog-preview-img" src="" alt="" width="960" height="570">
+      </div>
       <p id="dialog-summary"></p>
       <div>
         <h3 id="dialog-highlights-heading" class="stack-title">Key Highlights</h3>
