@@ -580,42 +580,18 @@ html[dir="rtl"] .header-shell {
   justify-content: center;
 }
 
-.status-badge {
-  align-self: flex-start;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.34rem 0.9rem;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--border);
-  background: var(--surface);
-  box-shadow: var(--shadow-card);
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--muted);
-  margin-block-end: 1.2rem;
-}
-
-.status-dot {
-  inline-size: 0.52rem;
-  block-size: 0.52rem;
-  border-radius: 50%;
-  background: var(--accent);
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .status-dot {
-    box-shadow: 0 0 0 4px var(--accent-soft);
-  }
-}
-
 .hero-title {
-  font-size: clamp(2.05rem, 1.35rem + 2.7vw, 3.6rem);
+  font-size: clamp(1.6rem, 1.15rem + 1.65vw, 2.55rem);
   font-weight: 800;
+  line-height: 1.24;
   margin-block-end: 1.15rem;
   display: flex;
   flex-direction: column;
-  gap: 0.1em;
+  gap: 0.16em;
+}
+
+html[lang="fa"] .hero-title {
+  line-height: 1.4;
 }
 
 .hero-line {

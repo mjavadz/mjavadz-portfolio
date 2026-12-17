@@ -2,7 +2,7 @@ import { PROJECTS } from './data/projects.js';
 
 const I18N = {
   en: {
-    pageTitle: 'mjavadz — Crafting High-Impact Web & Web3 Products',
+    pageTitle: 'mjavadz — Web & AI Product Engineering Services',
     skipLink: 'Skip to main content',
     brandRole: 'Product Engineer',
     navProjects: 'Work',
@@ -17,10 +17,9 @@ const I18N = {
     langAria: 'Switch language to Persian',
     themeToDark: 'Switch to dark theme',
     themeToLight: 'Switch to light theme',
-    heroBadge: 'Available for web & Web3 builds',
-    heroTitleLine1: 'Crafting fast,',
-    heroTitleLine2: 'high-impact web products',
-    heroTitleLine3: 'built to ship.',
+    heroTitleLine1: 'Designing, building & scaling',
+    heroTitleLine2: 'web products & AI services',
+    heroTitleLine3: 'with modern tools, from idea to launch & support.',
     heroLead:
       'Design-minded engineer building React web apps, e-commerce platforms, DeFi interfaces, and Chrome extensions — focused on speed, craft, and clean execution.',
     ctaWork: 'View Selected Work',
@@ -71,7 +70,7 @@ const I18N = {
     dialogClose: 'Close dialog'
   },
   fa: {
-    pageTitle: 'mjavadz — طراحی و مهندسی محصولات وب و وب۳',
+    pageTitle: 'mjavadz — مهندسی و خدمات محصولات وب و هوش مصنوعی',
     skipLink: 'پرش به محتوای اصلی',
     brandRole: 'مهندس محصول وب',
     navProjects: 'نمونه‌کارها',
@@ -86,10 +85,9 @@ const I18N = {
     langAria: 'تغییر زبان به انگلیسی',
     themeToDark: 'تغییر به حالت تیره',
     themeToLight: 'تغییر به حالت روشن',
-    heroBadge: 'در دسترس برای پروژه‌های وب و وب۳',
-    heroTitleLine1: 'ساخت محصولات وبِ',
-    heroTitleLine2: 'سریع، دقیق و ماندگار',
-    heroTitleLine3: 'از ایده تا اجرا.',
+    heroTitleLine1: 'طراحی، ساخت و توسعه‌',
+    heroTitleLine2: 'محصولات تحت وب و خدمات هوش مصنوعی',
+    heroTitleLine3: 'با به روز ترین امکانات از ایده تا اجرا و پشتیبانی.',
     heroLead:
       'طراحی و پیاده‌سازی وب‌اپلیکیشن‌ها، فروشگاه‌های آنلاین، رابط‌های دیفای و ابزارهای مرورگر — با تمرکز بر سرعت بالا، تجربه کاربری تمیز و اجرای بی‌نقص.',
     ctaWork: 'مشاهده نمونه‌کارها',
