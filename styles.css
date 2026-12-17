@@ -332,7 +332,8 @@ html[dir="rtl"] .header-shell {
   text-decoration: none;
   font-weight: 700;
   min-block-size: 2.75rem;
-  flex-shrink: 0;
+  flex: 0 1 auto;
+  min-inline-size: 0;
 }
 
 .brand-mark {
@@ -349,7 +350,8 @@ html[dir="rtl"] .header-shell {
 .brand-text {
   display: flex;
   flex-direction: column;
-  line-height: 1.15;
+  line-height: 1.2;
+  min-inline-size: 0;
 }
 
 .brand-name {
@@ -358,9 +360,12 @@ html[dir="rtl"] .header-shell {
 }
 
 .brand-role {
-  font-size: 0.74rem;
+  font-size: clamp(0.64rem, 0.58rem + 0.25vw, 0.75rem);
   font-weight: 500;
   color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .primary-nav {
@@ -423,7 +428,7 @@ html[dir="rtl"] .header-shell {
 .header-actions {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.32rem;
   flex-shrink: 0;
 }
 
@@ -433,16 +438,31 @@ html[dir="rtl"] .header-shell {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4rem;
-  min-inline-size: 2.65rem;
-  min-block-size: 2.65rem;
-  padding-inline: 0.8rem;
+  gap: 0.35rem;
+  min-inline-size: 2.25rem;
+  min-block-size: 2.25rem;
+  padding-inline: 0.55rem;
   border-radius: var(--radius-pill);
   border: 1px solid var(--border);
   background: var(--surface);
-  font-size: 0.84rem;
+  font-size: 0.8rem;
   font-weight: 600;
   transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+@media (min-width: 30rem) {
+  .header-actions {
+    gap: 0.45rem;
+  }
+
+  .cmd-btn,
+  .icon-btn,
+  .lang-btn {
+    min-inline-size: 2.65rem;
+    min-block-size: 2.65rem;
+    padding-inline: 0.8rem;
+    font-size: 0.84rem;
+  }
 }
 
 .cmd-btn {
@@ -578,24 +598,29 @@ html[dir="rtl"] .header-shell {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  inline-size: 100%;
 }
 
 .hero-title {
-  font-size: clamp(1.6rem, 1.15rem + 1.65vw, 2.55rem);
+  inline-size: 100%;
+  font-size: clamp(1.5rem, 1.08rem + 1.45vw, 2.25rem);
   font-weight: 800;
-  line-height: 1.24;
+  line-height: 1.3;
   margin-block-end: 1.15rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.16em;
+  text-align: start;
+  text-wrap: balance;
 }
 
 html[lang="fa"] .hero-title {
-  line-height: 1.4;
+  line-height: 1.48;
 }
 
 .hero-line {
-  display: block;
+  display: inline;
+}
+
+.hero-line::after {
+  content: " ";
 }
 
 .hero-title-accent {
@@ -611,15 +636,20 @@ html[lang="fa"] .hero-title {
 }
 
 .hero-lead {
-  max-inline-size: 52ch;
-  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.15rem);
-  line-height: 1.72;
+  inline-size: 100%;
+  font-size: clamp(0.98rem, 0.94rem + 0.25vw, 1.1rem);
+  line-height: 1.75;
   color: var(--muted);
   margin-block-end: 1.75rem;
+  text-align: justify;
+  text-align-last: start;
+  text-wrap: wrap;
+  hyphens: auto;
 }
 
 html[lang="fa"] .hero-lead {
-  line-height: 1.9;
+  line-height: 1.92;
+  text-justify: inter-word;
 }
 
 .hero-actions {
@@ -846,10 +876,22 @@ html[lang="fa"] .section-kicker {
   font-weight: 800;
 }
 
+.section-header > div:first-child {
+  max-inline-size: 40rem;
+}
+
 .section-sub {
-  max-inline-size: 54ch;
+  inline-size: 100%;
   color: var(--muted);
   margin-block-start: 0.5rem;
+  text-align: justify;
+  text-align-last: start;
+  text-wrap: wrap;
+  hyphens: auto;
+}
+
+html[lang="fa"] .section-sub {
+  text-justify: inter-word;
 }
 
 /* Filter Bar */
@@ -1107,14 +1149,19 @@ html[lang="fa"] .section-kicker {
 }
 
 .card-summary {
+  inline-size: 100%;
   color: var(--muted);
   font-size: 0.93rem;
   line-height: 1.68;
-  max-inline-size: 54ch;
+  text-align: justify;
+  text-align-last: start;
+  text-wrap: wrap;
+  hyphens: auto;
 }
 
 html[lang="fa"] .card-summary {
   line-height: 1.85;
+  text-justify: inter-word;
 }
 
 .card-highlights {
@@ -1130,6 +1177,9 @@ html[lang="fa"] .card-summary {
   padding-inline-start: 1rem;
   font-size: 0.86rem;
   color: var(--muted);
+  text-align: justify;
+  text-align-last: start;
+  hyphens: auto;
 }
 
 .card-highlights li::before {
@@ -1245,8 +1295,16 @@ html[lang="fa"] .card-summary {
 }
 
 .stack-desc {
+  inline-size: 100%;
   font-size: 0.9rem;
+  line-height: 1.65;
   color: var(--muted);
+  text-align: start;
+  text-wrap: pretty;
+}
+
+html[lang="fa"] .stack-desc {
+  line-height: 1.82;
 }
 
 /* ==========================================================================
@@ -1274,13 +1332,18 @@ html[lang="fa"] .card-summary {
 }
 
 .about-lead {
-  max-inline-size: 56ch;
+  inline-size: 100%;
   font-size: 1rem;
   line-height: 1.72;
+  text-align: justify;
+  text-align-last: start;
+  text-wrap: wrap;
+  hyphens: auto;
 }
 
 html[lang="fa"] .about-lead {
   line-height: 1.9;
+  text-justify: inter-word;
 }
 
 .about-pillars {
@@ -1297,10 +1360,14 @@ html[lang="fa"] .about-lead {
   color: var(--muted);
   font-size: 0.92rem;
   line-height: 1.65;
+  text-align: justify;
+  text-align-last: start;
+  hyphens: auto;
 }
 
 html[lang="fa"] .about-pillars li {
   line-height: 1.85;
+  text-justify: inter-word;
 }
 
 .about-pillars li::before {
@@ -1577,6 +1644,13 @@ dialog.cmd-dialog::backdrop {
   block-size: 100%;
   object-fit: cover;
   object-position: top center;
+}
+
+.dialog-body p,
+.dialog-highlights li {
+  text-align: justify;
+  text-align-last: start;
+  hyphens: auto;
 }
 
 .dialog-highlights {

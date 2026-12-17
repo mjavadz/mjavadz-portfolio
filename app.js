@@ -4,7 +4,7 @@ const I18N = {
   en: {
     pageTitle: 'mjavadz — Web & AI Product Engineering Services',
     skipLink: 'Skip to main content',
-    brandRole: 'Product Engineer',
+    brandRole: 'Web & AI Product Engineering',
     navProjects: 'Work',
     navStack: 'Expertise',
     navAbout: 'About',
@@ -72,7 +72,7 @@ const I18N = {
   fa: {
     pageTitle: 'mjavadz — مهندسی و خدمات محصولات وب و هوش مصنوعی',
     skipLink: 'پرش به محتوای اصلی',
-    brandRole: 'مهندس محصول وب',
+    brandRole: 'مهندسی محصولات وب و هوشواره‌ها',
     navProjects: 'نمونه‌کارها',
     navStack: 'تخصص‌ها',
     navAbout: 'درباره و ارتباط',
@@ -85,9 +85,9 @@ const I18N = {
     langAria: 'تغییر زبان به انگلیسی',
     themeToDark: 'تغییر به حالت تیره',
     themeToLight: 'تغییر به حالت روشن',
-    heroTitleLine1: 'طراحی، ساخت و توسعه‌',
+    heroTitleLine1: 'طراحی، ساخت و توسعه',
     heroTitleLine2: 'محصولات تحت وب و خدمات هوش مصنوعی',
-    heroTitleLine3: 'با به روز ترین امکانات از ایده تا اجرا و پشتیبانی.',
+    heroTitleLine3: 'با به‌روزترین امکانات از ایده تا اجرا و پشتیبانی.',
     heroLead:
       'طراحی و پیاده‌سازی وب‌اپلیکیشن‌ها، فروشگاه‌های آنلاین، رابط‌های دیفای و ابزارهای مرورگر — با تمرکز بر سرعت بالا، تجربه کاربری تمیز و اجرای بی‌نقص.',
     ctaWork: 'مشاهده نمونه‌کارها',
